@@ -1,0 +1,52 @@
+{
+  "solutions/i": [
+    ["Выбери фразу о привычке.", ["I usually walk to school.", "I am usually walk to school.", "I usually walking to school."], 0, "Для привычки подходит Present Simple: I usually walk."],
+    ["«She is reading now» описывает действие, которое происходит сейчас.", ["Правда", "Ложь"], 0, "is reading — Present Continuous, а now указывает на текущий момент."],
+    ["___ there any lockers in the school?", ["Is", "Are", "Does"], 1, "С lockers во множественном числе употребляем are there."]
+  ],
+  "solutions/1": [
+    ["What time ___ you leave yesterday?", ["were", "do", "did"], 2, "В вопросе Past Simple используем did + начальную форму leave."],
+    ["«The film was bored» означает, что фильм был скучным.", ["Правда", "Ложь"], 1, "Bored описывает того, кому скучно. Фильм был скучным: The film was boring."],
+    ["Как дать совет отдохнуть?", ["You should rest.", "You should to rest.", "You should resting."], 0, "После should ставим начальную форму глагола без to."]
+  ],
+  "solutions/2": [
+    ["While we ___ home, it started to rain.", ["were walking", "are walking", "walking"], 0, "Длительное действие на фоне внезапного события выражаем Past Continuous."],
+    ["«At seven, I was having dinner» описывает ужин в процессе в семь часов.", ["Правда", "Ложь"], 0, "Past Continuous показывает, что в указанный момент действие уже шло."],
+    ["Which noun comes from «invite»?", ["invent", "invitation", "invitingly"], 1, "Invite — приглашать. Invitation — приглашение."]
+  ],
+  "solutions/3": [
+    ["How ___ tickets do we need?", ["much", "many", "little"], 1, "Tickets можно посчитать, поэтому используем how many."],
+    ["«You needn’t print it» означает, что печатать запрещено.", ["Правда", "Ложь"], 1, "Needn’t означает, что печатать необязательно. Запрет выражает mustn’t."],
+    ["Would you like ___ water?", ["many", "a few", "some"], 2, "В предложениях угоститься используем some, а water — неисчисляемое."]
+  ],
+  "solutions/4": [
+    ["Today is much ___ than yesterday.", ["colder", "coldest", "cold"], 0, "Much усиливает сравнительную степень: much colder."],
+    ["«The water isn’t warm enough» значит, что вода недостаточно тёплая.", ["Правда", "Ложь"], 0, "Enough после warm указывает на достаточную степень, а isn’t её отрицает."],
+    ["It’s the ___ mountain in the country.", ["higher", "highest", "more high"], 1, "Если сравниваем со всеми горами страны, используем превосходную степень highest."]
+  ],
+  "solutions/5": [
+    ["If she gets the job, she ___ in June.", ["will start", "started", "would started"], 0, "В First Conditional после условия с Present Simple ставим will + начальную форму."],
+    ["«She probably won’t stay long» выражает предположение.", ["Правда", "Ложь"], 0, "Probably обозначает вероятность и обычно ставится перед won’t."],
+    ["Look at those clouds! It ___ rain.", ["going to", "is going to", "will to"], 1, "Для прогноза по видимым признакам подходит is going to."]
+  ],
+  "solutions/6": [
+    ["I ___ to Rome last year.", ["have gone", "have been", "went"], 2, "Last year — законченное время, поэтому используем Past Simple."],
+    ["«Mia has gone to the museum» означает, что Миа уже вернулась.", ["Правда", "Ложь"], 1, "Has gone означает, что Миа ушла и ещё не вернулась."],
+    ["Have you ever ___ an aquarium?", ["visited", "visit", "visiting"], 0, "После have нужна третья форма visited."]
+  ],
+  "solutions/7": [
+    ["If I had more money, I ___ travel.", ["will", "would", "did"], 1, "Воображаемая ситуация: If + Past Simple, затем would + начальная форма."],
+    ["«When I arrived, the shop had closed» означает, что магазин закрылся раньше моего прихода.", ["Правда", "Ложь"], 0, "Had closed — Past Perfect, действие завершилось до момента arrived."],
+    ["They decided ___ for the bus.", ["to wait", "waiting", "waited"], 0, "После decide ставим to + начальную форму."]
+  ],
+  "solutions/8": [
+    ["She ___ us that she was busy.", ["said", "told", "told to"], 1, "Tell употребляется с адресатом без to: she told us."],
+    ["В косвенной речи yesterday часто меняется на the day before.", ["Правда", "Ложь"], 0, "Если точка отсчёта изменилась, yesterday передаём как the day before."],
+    ["‘I will call.’ → He said he ___ call.", ["had", "will to", "would"], 2, "При согласовании времён will меняется на would."]
+  ],
+  "solutions/9": [
+    ["The device ___ invented in 1995.", ["is", "was", "has"], 1, "В пассиве Past Simple: was/were + третья форма."],
+    ["«The screen has been repaired» — пассив в Present Perfect.", ["Правда", "Ложь"], 0, "Формула — has/have been + третья форма глагола."],
+    ["The phone will ___ delivered tomorrow.", ["be", "been", "being"], 0, "Будущий пассив строим как will be + третья форма."]
+  ]
+}
