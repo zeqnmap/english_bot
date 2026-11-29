@@ -19,14 +19,24 @@ class Student:
             return
         book = BOOKS[book_id]
         opened = self.storage.opened(chat, book_id)
-        rows = [[(f"📖 {unit_label(unit)}", f"u:{book_id}:{unit['id']}")]
-                for unit in book["units"] if unit["id"] in opened]
-        if rows:
-            hint = "Выбери урок."
+        units = [unit for unit in book["units"] if unit["id"] in opened]
+        rows = [[(f"📖 {unit_label(unit)}", f"u:{book_id}:{unit['id']}")] for unit in units]
+        lines = [f"📚 {book['title']}", ""]
+        if units:
+            total = sum(len(cards(unit, kind)) for unit in units for kind in ("w", "g"))
+            known = sum(len(self.storage.marked(chat, book_id, unit["id"], kind))
+                        for unit in units for kind in ("w", "g"))
+            tests = [unit for unit in units if questions(book_id, unit)]
+            finished = sum(self.storage.result(chat, book_id, unit["id"]) is not None for unit in tests)
+            lines.extend(["Твой прогресс",
+                          f"✅ Карточки: {known} из {total}"])
+            if tests:
+                lines.append(f"🎮 Тесты: {finished} из {len(tests)}")
+            lines.extend(["", "Выбери урок."])
         else:
-            hint = "Учитель пока не открыл уроки."
+            lines.append("Учитель пока не открыл уроки.")
             rows.append([("🔄 Проверить доступ", "s")])
-        self.telegram.send(chat, f"📚 {book['title']}\n\n{hint}", rows)
+        self.telegram.send(chat, "\n".join(lines), rows)
 
     def unit_menu(self, chat, book, unit):
         uid = unit["id"]

@@ -56,7 +56,11 @@ class Telegram:
 
     def poll(self, handler):
         self.call("getMe")
-        logging.info("Telegram bot connected")
+        self.call("setMyCommands", scope={"type": "all_private_chats"}, commands=[
+            {"command": "start", "description": "В начало меню и к своему прогрессу"},
+        ])
+        self.call("setChatMenuButton", menu_button={"type": "commands"})
+        logging.info("Telegram bot connected; command menu configured")
         offset = 0
         delay = 1
         while True:
