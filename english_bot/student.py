@@ -1,4 +1,4 @@
-from .content import BOOKS, PAGE_SIZE, cards, get_unit, index, page_buttons, questions, unit_label
+from .content import BOOKS, cards, get_unit, index, questions, unit_label
 
 
 class Student:
@@ -22,74 +22,75 @@ class Student:
         rows = [[(f"📖 {unit_label(unit)}", f"u:{book_id}:{unit['id']}")]
                 for unit in book["units"] if unit["id"] in opened]
         if rows:
-            hint = "👇 Выбери урок, чтобы открыть карточки и сыграть в мини-тест."
+            hint = "Выбери урок."
         else:
-            hint = "⏳ Учитель скоро откроет материалы. Нажми кнопку, чтобы проверить доступ."
-        self.telegram.send(chat, f"📚 {book['title']}\n\n{hint}",
-                           rows + [[("🔄 Проверить доступ", "s")]])
+            hint = "Учитель пока не открыл уроки."
+            rows.append([("🔄 Проверить доступ", "s")])
+        self.telegram.send(chat, f"📚 {book['title']}\n\n{hint}", rows)
 
     def unit_menu(self, chat, book, unit):
-        unit_id = unit["id"]
-        totals = []
+        uid = unit["id"]
+        total = sum(len(cards(unit, kind)) for kind in ("w", "g"))
+        known = sum(len(self.storage.marked(chat, book, uid, kind)) for kind in ("w", "g"))
+        lines = [f"📖 {unit_label(unit)}"]
         rows = []
-        for kind, title in (("w", "Слова"), ("g", "Грамматика")):
-            items = cards(unit, kind)
-            if items:
-                count = len(self.storage.marked(chat, book, unit_id, kind))
-                icon = "🔤" if kind == "w" else "🧩"
-                totals.append(f"{icon} {title}: {count}/{len(items)} отмечено")
-                rows.append([(f"{icon} {title}", f"l:{book}:{unit_id}:{kind}:0")])
-        total = len(questions(book, unit))
         if total:
+            lines.append(f"Карточки: {known} из {total} отмечено")
+            rows.append([("📚 Повторить", f"v:{book}:{uid}")])
+        test_size = len(questions(book, unit))
+        if test_size:
             quiz = self.storage.quiz(chat)
-            same = quiz and quiz["book"] == book and quiz["unit"] == unit_id
-            rows.append([("🎮 Продолжить игру" if same else "🎮 Начать мини-тест", f"q:{book}:{unit_id}")])
-            result = self.storage.result(chat, book, unit_id)
+            same = quiz and quiz["book"] == book and quiz["unit"] == uid
+            rows.append([("🎮 Продолжить тест" if same else "🎮 Пройти тест", f"q:{book}:{uid}")])
+            result = self.storage.result(chat, book, uid)
             if result:
-                totals.append(f"🏆 Рекорд: {result['best']}/{total} · попыток: {result['attempts']}")
-        rows.append([("↩️ К урокам", "s")])
-        hint = "👇 Выбери, что повторить. В мини-тесте за каждый верный ответ начисляется 1 балл."
-        self.telegram.send(chat, "\n".join([f"📖 {unit_label(unit)}", *totals, "", hint]), rows)
+                lines.append(f"Лучший тест: {result['best']} из {test_size}")
+        rows.append([("↩ К урокам", "s")])
+        lines.extend(["", "Повтори слова и правила или проверь себя в тесте."])
+        self.telegram.send(chat, "\n".join(lines), rows)
 
-    def list_cards(self, chat, book, unit, kind, page):
-        items = cards(unit, kind)
-        start = page * PAGE_SIZE
-        if not 0 <= start < len(items):
-            return
+    def review(self, chat, book, unit, args):
         uid = unit["id"]
-        marked = self.storage.marked(chat, book, uid, kind)
-        rows = [[(("✅ " if i in marked else "▫️ ") + item[0], f"c:{book}:{uid}:{kind}:{i}")]
-                for i, item in enumerate(items[start:start + PAGE_SIZE], start)]
-        rows += page_buttons(page, len(items), f"l:{book}:{uid}:{kind}")
-        rows.append([("↩️ К уроку", f"u:{book}:{uid}")])
-        title = "🔤 Слова" if kind == "w" else "🧩 Грамматика"
-        hint = "👇 Выбери карточку. ✅ означает, что ты уже её отметил."
-        self.telegram.send(chat, f"{title} · страница {page + 1}\n\n{hint}", rows)
-
-    def card(self, chat, book, unit, kind, item_id, mark=None):
-        items = cards(unit, kind)
-        if not 0 <= item_id < len(items):
+        words, rules = cards(unit, "w"), cards(unit, "g")
+        # Spread the rules through the deck while keeping both source orders.
+        deck = [(2 * i, "w", i, item) for i, item in enumerate(words)]
+        deck += [(2 * (i * len(words) // len(rules)) + 1, "g", i, item)
+                 for i, item in enumerate(rules)]
+        deck.sort()
+        known = {kind: self.storage.marked(chat, book, uid, kind) for kind in ("w", "g")}
+        complete = all(item_id in known[kind] for _, kind, item_id, _ in deck)
+        back = [("↩ К уроку", f"u:{book}:{uid}")]
+        if not args:
+            start = 0
+        elif len(args) == 2 and args[1] in {"skip", "known"}:
+            position = index(args[0])
+            if not 0 <= position < len(deck):
+                return
+            _, kind, item_id, _ = deck[position]
+            if args[1] == "known":
+                self.storage.set_mark(chat, book, uid, kind, item_id, True)
+                known[kind].add(item_id)
+            start = position + 1
+        else:
             return
-        uid = unit["id"]
-        if mark is not None:
-            self.storage.set_mark(chat, book, uid, kind, item_id, mark)
-        marked = item_id in self.storage.marked(chat, book, uid, kind)
-        base = f"{book}:{uid}:{kind}:{item_id}"
-        rows = [[("↩️ Снять отметку" if marked else "✅ Уже знаю",
-                  f"m:{base}:{int(not marked)}")]]
-        nav = []
-        if item_id > 0:
-            nav.append(("⬅️ Назад", f"c:{book}:{uid}:{kind}:{item_id - 1}"))
-        if item_id + 1 < len(items):
-            nav.append(("Дальше ➡️", f"c:{book}:{uid}:{kind}:{item_id + 1}"))
-        if nav:
-            rows.append(nav)
-        rows.append([("📋 К списку", f"l:{book}:{uid}:{kind}:{item_id // PAGE_SIZE}")])
-        icon = "🔤" if kind == "w" else "🧩"
-        hint = ("✅ Карточка отмечена. Можешь перейти дальше или снять отметку."
-                if marked else "👇 Прочитай и нажми «✅ Уже знаю», если всё понятно.")
-        text = "\n\n".join([f"{icon} Карточка {item_id + 1}/{len(items)}", *items[item_id], hint])
-        self.telegram.send(chat, text, rows, self.storage.image(book, uid, kind, item_id))
+        for position in range(start, len(deck)):
+            _, kind, item_id, item = deck[position]
+            if not complete and item_id in known[kind]:
+                continue
+            title = "🔤 Слово" if kind == "w" else "🧩 Правило"
+            text = "\n\n".join([title, *item])
+            prefix = f"v:{book}:{uid}:{position}"
+            choices = []
+            if not complete:
+                text += "\n\n«Знаю» — отметить. «Дальше» — оставить на потом."
+                choices.append(("✓ Знаю", f"{prefix}:known"))
+            choices.append(("Дальше →", f"{prefix}:skip"))
+            self.telegram.send(chat, text, [choices, back], self.storage.image(book, uid, kind, item_id))
+            return
+        remaining = sum(item_id not in known[kind] for _, kind, item_id, _ in deck)
+        text = (f"На сегодня всё. Карточек без отметки: {remaining}. Их можно повторить позже."
+                if remaining else "🎉 Все карточки отмечены. Можно проверить себя в тесте.")
+        self.telegram.send(chat, text, [back])
 
     def show_question(self, chat, book, unit, quiz, feedback=""):
         items = questions(book, unit)
@@ -97,12 +98,11 @@ class Student:
         if not 0 <= step < len(items):
             return
         question = items[step]
-        rows = [[(f"{chr(65 + i)} · {option}", f"r:{book}:{unit['id']}:{quiz['token']}:{step}:{i}")]
+        rows = [[(option, f"r:{book}:{unit['id']}:{quiz['token']}:{step}:{i}")]
                 for i, option in enumerate(question["options"])]
         rows.append([("↩️ К уроку", f"u:{book}:{unit['id']}")])
-        progress = "🟩" * step + "⬜" * (len(items) - step)
-        text = (f"🎮 Вопрос {step + 1}/{len(items)}  {progress}\n"
-                f"⭐ Баллы: {quiz['score']}\n\n{question['prompt']}\n\n👇 Выбери один вариант.")
+        text = (f"🎮 Вопрос {step + 1} из {len(items)} · Баллы: {quiz['score']}\n\n"
+                f"{question['prompt']}\n\nВыбери ответ.")
         if feedback:
             text = f"{feedback}\n\n{text}"
         self.telegram.send(chat, text, rows, self.storage.image(book, unit["id"], "q", step))
@@ -154,12 +154,13 @@ class Student:
             self.unit_menu(chat, book, unit)
         elif action in {"q", "r", "n"}:
             self.quiz_action(chat, book, unit, action, args)
+        elif action == "v":
+            self.review(chat, book, unit, args)
         elif len(args) >= 2 and args[0] in {"w", "g"}:
+            # Buttons in messages sent before the simplified menu still work.
             kind, value, *tail = args
             value = index(value)
-            if action == "l":
-                self.list_cards(chat, book, unit, kind, value)
-            elif action == "c":
-                self.card(chat, book, unit, kind, value)
-            elif action == "m" and tail in (["0"], ["1"]):
-                self.card(chat, book, unit, kind, value, tail == ["1"])
+            if action == "m" and tail in (["0"], ["1"]) and 0 <= value < len(cards(unit, kind)):
+                self.storage.set_mark(chat, book, uid, kind, value, tail == ["1"])
+            if action in {"l", "c", "m"}:
+                self.review(chat, book, unit, [])
