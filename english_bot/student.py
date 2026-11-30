@@ -61,9 +61,8 @@ class Student:
             rows.append([("📚 Повторить", f"v:{book}:{uid}")])
         test_size = len(questions(book, unit))
         if test_size:
-            quiz = self.storage.quiz(chat)
-            same = quiz and quiz["book"] == book and quiz["unit"] == uid
-            rows.append([("🎮 Продолжить тест" if same else "🎮 Пройти тест", f"q:{book}:{uid}")])
+            quiz = self.storage.quiz(chat, book, uid)
+            rows.append([("🎮 Продолжить тест" if quiz else "🎮 Пройти тест", f"q:{book}:{uid}")])
             result = self.storage.result(chat, book, uid)
             if result:
                 lines.append(f"Лучший тест: {result['best']} из {test_size}")
@@ -131,18 +130,23 @@ class Student:
 
     def quiz_action(self, chat, book, unit, action, args):
         items = questions(book, unit)
-        quiz = self.storage.quiz(chat)
         uid = unit["id"]
-        same = quiz and quiz["book"] == book and quiz["unit"] == uid
-        if action == "q" and items:
-            self.show_question(chat, book, unit, quiz if same else self.storage.start_quiz(chat, book, uid))
+        quiz = self.storage.quiz(chat, book, uid)
+        if action == "q":
+            if items:
+                self.show_question(chat, book, unit, quiz or self.storage.start_quiz(chat, book, uid))
             return
-        if not same or not args or args[0] != quiz["token"]:
+        if not quiz:
+            if action == "r" and self.storage.result(chat, book, uid):
+                self.unit_menu(chat, book, unit)
+            return
+        if len(args) < 2 or args[0] != quiz["token"]:
             return
         step = quiz["step"]
-        if len(args) < 2 or index(args[1]) != step or not 0 <= step < len(items):
+        submitted_step = index(args[1])
+        if not 0 <= submitted_step <= step < len(items):
             return
-        if action == "n":
+        if action == "n" or submitted_step < step:
             self.show_question(chat, book, unit, quiz)
             return
         question = items[step]
@@ -150,11 +154,14 @@ class Student:
         if not 0 <= choice < len(question["options"]):
             return
         correct = choice == question["correct"]
-        next_step, score = self.storage.answer(quiz, correct, len(items))
+        outcome = self.storage.answer(quiz, correct, len(items))
+        if outcome is None:
+            return
+        next_step, score = outcome
         feedback = "🎉 Верно! +1 балл" if correct else f"💡 Верный ответ: {question['options'][question['correct']]}."
         text = f"{feedback}\n{question['why']}"
         if next_step < len(items):
-            self.show_question(chat, book, unit, self.storage.quiz(chat), feedback=text)
+            self.show_question(chat, book, unit, self.storage.quiz(chat, book, uid), feedback=text)
             return
         text += (f"\n\n🏁 Игра завершена! Результат: {score} из {len(items)}."
                  "\n🔁 Можешь сыграть ещё раз или вернуться к карточкам урока.")

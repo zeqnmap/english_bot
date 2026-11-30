@@ -25,10 +25,11 @@ class Storage:
                 student INTEGER, book TEXT, unit TEXT, kind TEXT, item INTEGER,
                 PRIMARY KEY (student, book, unit, kind, item)
             );
-            CREATE TABLE IF NOT EXISTS quizzes (
-                student INTEGER PRIMARY KEY, token TEXT NOT NULL,
+            CREATE TABLE IF NOT EXISTS quiz_attempts (
+                student INTEGER NOT NULL, token TEXT NOT NULL,
                 book TEXT NOT NULL, unit TEXT NOT NULL,
-                step INTEGER NOT NULL, score INTEGER NOT NULL
+                step INTEGER NOT NULL, score INTEGER NOT NULL,
+                PRIMARY KEY (student, book, unit)
             );
             CREATE TABLE IF NOT EXISTS results (
                 student INTEGER, book TEXT, unit TEXT, best INTEGER NOT NULL,
@@ -44,6 +45,13 @@ class Storage:
                 kind TEXT NOT NULL, item INTEGER NOT NULL
             );
         """)
+        if self.one("SELECT 1 FROM sqlite_master WHERE type='table' AND name='quizzes'"):
+            with self.db:
+                self.db.execute("""
+                    INSERT OR IGNORE INTO quiz_attempts(student, token, book, unit, step, score)
+                    SELECT student, token, book, unit, step, score FROM quizzes
+                """)
+                self.db.execute("DROP TABLE quizzes")
 
     def one(self, sql, *args):
         return self.db.execute(sql, args).fetchone()
@@ -76,7 +84,6 @@ class Storage:
     def assign(self, student, book):
         with self.db:
             self.db.execute("UPDATE students SET book=? WHERE id=?", (book, student))
-            self.db.execute("DELETE FROM quizzes WHERE student=? AND book<>?", (student, book))
 
     def allowed(self, student, book, unit):
         return bool(self.one("""
@@ -95,7 +102,6 @@ class Storage:
                 self.db.execute("INSERT OR IGNORE INTO access VALUES (?, ?, ?)", args)
             else:
                 self.db.execute("DELETE FROM access WHERE student=? AND book=? AND unit=?", args)
-                self.db.execute("DELETE FROM quizzes WHERE student=? AND book=? AND unit=?", args)
 
     def marked(self, student, book, unit, kind):
         return {row["item"] for row in self.all("""
@@ -110,31 +116,38 @@ class Storage:
             else:
                 self.db.execute("DELETE FROM marks WHERE student=? AND book=? AND unit=? AND kind=? AND item=?", args)
 
-    def quiz(self, student):
-        return self.one("SELECT * FROM quizzes WHERE student=?", student)
+    def quiz(self, student, book, unit):
+        return self.one("SELECT * FROM quiz_attempts WHERE student=? AND book=? AND unit=?",
+                        student, book, unit)
 
     def start_quiz(self, student, book, unit):
         with self.db:
-            self.db.execute("INSERT OR REPLACE INTO quizzes VALUES (?, ?, ?, ?, 0, 0)",
+            self.db.execute("INSERT OR IGNORE INTO quiz_attempts VALUES (?, ?, ?, ?, 0, 0)",
                             (student, token_hex(5), book, unit))
-        return self.quiz(student)
+        return self.quiz(student, book, unit)
 
     def answer(self, quiz, correct, total):
         student, book, unit = quiz["student"], quiz["book"], quiz["unit"]
         step = quiz["step"] + 1
         score = quiz["score"] + int(correct)
+        key = (student, book, unit, quiz["token"], quiz["step"])
         with self.db:
-            if step == total:
-                self.db.execute("""
-                    INSERT INTO results VALUES (?, ?, ?, ?, 1)
-                    ON CONFLICT(student, book, unit) DO UPDATE
-                    SET best=max(best, excluded.best), attempts=attempts+1
-                """, (student, book, unit, score))
-                self.db.execute("DELETE FROM quizzes WHERE student=?", (student,))
+            if step < total:
+                saved = self.db.execute("""
+                    UPDATE quiz_attempts SET step=?, score=?
+                    WHERE student=? AND book=? AND unit=? AND token=? AND step=?
+                """, (step, score, *key))
             else:
-                self.db.execute("UPDATE quizzes SET step=?, score=? WHERE student=?",
-                                (step, score, student))
-        return step, score
+                saved = self.db.execute("""
+                    DELETE FROM quiz_attempts WHERE student=? AND book=? AND unit=? AND token=? AND step=?
+                """, key)
+                if saved.rowcount:
+                    self.db.execute("""
+                        INSERT INTO results VALUES (?, ?, ?, ?, 1)
+                        ON CONFLICT(student, book, unit) DO UPDATE
+                        SET best=max(best, excluded.best), attempts=attempts+1
+                    """, (student, book, unit, score))
+        return (step, score) if saved.rowcount else None
 
     def result(self, student, book, unit):
         return self.one("SELECT * FROM results WHERE student=? AND book=? AND unit=?", student, book, unit)

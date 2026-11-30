@@ -17,6 +17,7 @@ class Admin:
                            [[("👥 Ученики", "as:0"), ("🖼 Иллюстрации", "ab")]], after=after)
 
     def help(self, chat, *, after=None):
+        self.storage.cancel_target(chat)
         self.screen.show(
             chat,
             "❓ Как пользоваться панелью\n\n"
@@ -161,7 +162,8 @@ class Admin:
         back = [("📋 К списку", f"al:{book}:{uid}:{kind}:{value // PAGE_SIZE}")]
         if action == "at":
             self.storage.set_target(chat, book, uid, kind, value)
-            self.screen.show(chat, f"📎 Отправьте фото для «{label}» прямо сюда. Для отмены нажмите /cancel.")
+            self.screen.show(chat, f"📎 Отправьте фото для «{label}» прямо сюда.",
+                             [[("↩ Отмена", f"ai:{book}:{uid}:{kind}:{value}")]])
             return
         if action == "ax":
             self.storage.remove_image(book, uid, kind, value)
@@ -177,6 +179,8 @@ class Admin:
         if chat != self.admin_id:
             return
         action, *args = payload
+        if action != "at" and self.storage.target(chat):
+            self.storage.cancel_target(chat)
         if action == "a":
             self.home(chat)
         elif action == "as" and len(args) == 1:
