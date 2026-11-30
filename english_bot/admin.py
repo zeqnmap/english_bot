@@ -12,9 +12,11 @@ class Admin:
 
     def home(self, chat, *, after=None):
         self.screen.show(chat, "🧑‍🏫 Панель преподавателя\n\n"
-                           "👥 Ученики — назначить учебник, открыть урок или посмотреть прогресс.\n"
+                           "👥 Ученики — назначить учебник и открыть уроки.\n"
+                           "📊 Прогресс — посмотреть карточки и результаты тестов ученика.\n"
                            "🖼 Иллюстрации — добавить фото к карточке или вопросу.",
-                           [[("👥 Ученики", "as:0"), ("🖼 Иллюстрации", "ab")]], after=after)
+                           [[("👥 Ученики", "as:0"), ("📊 Прогресс", "ar:0")],
+                            [("🖼 Иллюстрации", "ab")]], after=after)
 
     def help(self, chat, *, after=None):
         self.storage.cancel_target(chat)
@@ -24,8 +26,9 @@ class Admin:
             "1. Попросите ученика отправить боту /start в личном чате. "
             "После этого он появится в разделе «👥 Ученики».\n"
             "2. Выберите ученика, назначьте учебник и откройте нужный урок "
-            "в разделе «🔑 Доступ и прогресс». Там же видны отметки и результаты тестов.\n"
-            "3. Чтобы добавить фото, откройте «🖼 Иллюстрации», выберите урок и карточку "
+            "в разделе «🔑 Доступ к урокам».\n"
+            "3. Чтобы посмотреть отметки и результаты тестов, откройте «📊 Прогресс» и выберите ученика.\n"
+            "4. Чтобы добавить фото, откройте «🖼 Иллюстрации», выберите урок и карточку "
             "или вопрос. Нажмите «Добавить фото» и отправьте изображение в чат.\n\n"
             "Команда /start возвращает в панель.",
             [[("↩ В панель", "a")]], after=after,
@@ -44,21 +47,69 @@ class Admin:
                 self.screen.show(chat, "🖼 Сначала откройте «Иллюстрации» и выберите, куда прикрепить фото.",
                                    [[("🖼 Иллюстрации", "ab")]], after=after)
 
-    def students(self, chat, page):
+    def students(self, chat, page, *, progress=False):
         if page < 0:
             return
         students = self.storage.students(page, PAGE_SIZE)
         rows = []
         for student in students[:PAGE_SIZE]:
-            name = student["name"] or str(student["id"])
-            rows.append([(f"👤 {name}", f"ap:{student['id']}")])
+            name = student["name"] or "Ученик"
+            tag = f"@{student['username']}" if student["username"] else f"ID {student['id']}"
+            action = f"ag:{student['id']}:{page}:0" if progress else f"ap:{student['id']}"
+            rows.append([(f"👤 {name[:32]} · {tag}", action)])
         total = page * PAGE_SIZE + len(students)
-        rows += page_buttons(page, total, "as")
+        rows += page_buttons(page, total, "ar" if progress else "as")
         rows.append([("↩️ В меню", "a")])
-        hint = ("👇 Выберите ученика, чтобы настроить доступ или посмотреть прогресс."
-                if students else "Попросите ученика отправить /start боту в личном чате.")
-        text = f"👥 Ученики\n\n{hint}"
-        self.screen.show(chat, text, rows)
+        title = "📊 Прогресс" if progress else "👥 Ученики"
+        if students:
+            hint = ("Выберите ученика, чтобы посмотреть результаты."
+                    if progress else "Выберите ученика, чтобы настроить доступ.")
+        else:
+            hint = "Попросите ученика отправить /start боту в личном чате."
+        self.screen.show(chat, f"{title}\n\n{hint}", rows)
+
+    def progress(self, chat, student, roster_page, page):
+        if roster_page < 0 or page < 0:
+            return
+        sid = student["id"]
+        book = student["book"]
+        back = [("↩ К списку учеников", f"ar:{roster_page}")]
+        lines = [f"📊 Прогресс · {student['name'] or sid}"]
+        if book not in BOOKS:
+            self.screen.show(chat, "\n\n".join([*lines, "Учебник ещё не назначен."]), [back])
+            return
+
+        lines.append(BOOKS[book]["title"])
+        opened = self.storage.opened(sid, book)
+        reports = []
+        for unit in BOOKS[book]["units"]:
+            uid = unit["id"]
+            result = self.storage.result(sid, book, uid)
+            attempt = self.storage.quiz(sid, book, uid)
+            marks = {kind: self.storage.marked(sid, book, uid, kind) for kind in ("w", "g")}
+            if uid not in opened and not (result or attempt or any(marks.values())):
+                continue
+            title = unit_label(unit) + ("" if uid in opened else " · доступ закрыт")
+            details = [title]
+            for kind in marks:
+                total = len(cards(unit, kind))
+                if total:
+                    details.append(f"{KINDS[kind]}: {len(marks[kind])}/{total}")
+            test_size = len(questions(book, unit))
+            if result:
+                details.append(f"🎮 Лучший тест: {result['best']}/{test_size} · попыток: {result['attempts']}")
+            elif test_size and not attempt:
+                details.append("🎮 Тест ещё не пройден")
+            if attempt:
+                details.append(f"⏳ Текущий тест: {attempt['step']}/{test_size} ответов")
+            reports.append("\n".join(details))
+
+        start = page * PAGE_SIZE
+        if page and start >= len(reports):
+            return
+        lines.extend(reports[start:start + PAGE_SIZE] or ["Пока нет открытых уроков или результатов."])
+        rows = page_buttons(page, len(reports), f"ag:{sid}:{roster_page}")
+        self.screen.show(chat, "\n\n".join(lines), rows + [back])
 
     def profile(self, chat, student):
         sid = student["id"]
@@ -76,8 +127,8 @@ class Admin:
             rows.append([(f"📚 {label}", f"aa:{sid}")])
             hints.append("📚 Выберите учебник для этого ученика.")
         if book in BOOKS:
-            rows.append([("🔑 Доступ и прогресс", f"au:{sid}")])
-            hints.append("🔑 Здесь можно открыть уроки и проверить результаты.")
+            rows.append([("🔑 Доступ к урокам", f"au:{sid}")])
+            hints.append("🔑 Здесь можно открыть или закрыть уроки.")
         rows.append([("↩️ К ученикам", "as:0")])
         text = "\n".join([f"👤 {student['name']} · {username}", f"ID {sid}", title, "", *hints])
         self.screen.show(chat, text, rows)
@@ -95,7 +146,7 @@ class Admin:
             rows.append([(f"{state} {unit_label(unit)}", f"ad:{sid}:{book}:{uid}")])
         rows.append([("↩️ К ученику", f"ap:{sid}")])
         text = (f"🔑 {student['name']} · {BOOKS[book]['title']}\n\n"
-                "👇 Выберите урок, чтобы изменить доступ или посмотреть прогресс.\n"
+                "👇 Выберите урок, чтобы изменить доступ.\n"
                 "🔓 Открыт · 🔒 Закрыт")
         self.screen.show(chat, text, rows)
 
@@ -106,11 +157,6 @@ class Admin:
             self.storage.set_access(sid, book, uid, args == ["1"])
         opened = self.storage.allowed(sid, book, uid)
         lines = [student["name"], unit_label(unit), "🔓 Доступ открыт" if opened else "🔒 Доступ закрыт"]
-        for kind in ("w", "g"):
-            lines.append(f"{KINDS[kind]}: {len(self.storage.marked(sid, book, uid, kind))}/{len(cards(unit, kind))}")
-        result = self.storage.result(sid, book, uid)
-        if result:
-            lines.append(f"🏆 Рекорд теста: {result['best']}/{len(questions(book, unit))} · попыток: {result['attempts']}")
         label = "🔒 Закрыть урок" if opened else "🔓 Открыть урок"
         hint = ("После закрытия кнопки урока перестанут работать у ученика."
                 if opened else "После открытия ученик увидит урок в своём списке.")
@@ -183,8 +229,8 @@ class Admin:
             self.storage.cancel_target(chat)
         if action == "a":
             self.home(chat)
-        elif action == "as" and len(args) == 1:
-            self.students(chat, index(args[0]))
+        elif action in {"as", "ar"} and len(args) == 1:
+            self.students(chat, index(args[0]), progress=action == "ar")
         elif action in {"ab", "am", "al", "ai", "at", "ax"}:
             self.media(chat, action, args)
         elif args and args[0].isascii() and args[0].isdecimal() and len(args[0]) <= 16:
@@ -194,7 +240,9 @@ class Admin:
 
     def student_action(self, chat, student, action, args):
         sid = student["id"]
-        if action == "ap":
+        if action == "ag" and len(args) == 2:
+            self.progress(chat, student, index(args[0]), index(args[1]))
+        elif action == "ap":
             self.profile(chat, student)
         elif action == "aa":
             if len(args) == 1 and args[0] in BOOKS:
