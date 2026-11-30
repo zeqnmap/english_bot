@@ -10,6 +10,9 @@ class Storage:
         self.db.row_factory = sqlite3.Row
         self.db.execute("PRAGMA journal_mode=WAL")
         self.db.executescript("""
+            CREATE TABLE IF NOT EXISTS screens (
+                chat INTEGER PRIMARY KEY, message INTEGER NOT NULL, photo INTEGER NOT NULL
+            );
             CREATE TABLE IF NOT EXISTS students (
                 id INTEGER PRIMARY KEY, name TEXT NOT NULL,
                 username TEXT NOT NULL, book TEXT
@@ -47,6 +50,14 @@ class Storage:
 
     def all(self, sql, *args):
         return self.db.execute(sql, args).fetchall()
+
+    def screen(self, chat):
+        return self.one("SELECT message, photo FROM screens WHERE chat=?", chat)
+
+    def save_screen(self, chat, message, photo):
+        with self.db:
+            self.db.execute("INSERT OR REPLACE INTO screens VALUES (?, ?, ?)",
+                            (chat, message, bool(photo)))
 
     def register(self, student, name, username):
         with self.db:

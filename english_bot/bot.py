@@ -1,5 +1,6 @@
 from .admin import Admin
 from .student import Student
+from .screen import Screen
 
 
 class Bot:
@@ -7,8 +8,9 @@ class Bot:
         self.telegram = telegram
         self.storage = storage
         self.admin_id = admin_id
-        self.admin = Admin(telegram, storage, admin_id)
-        self.student = Student(telegram, storage)
+        self.screen = Screen(telegram, storage)
+        self.admin = Admin(self.screen, storage, admin_id)
+        self.student = Student(self.screen, storage)
 
     def handle(self, update):
         callback = update.get("callback_query")
@@ -22,6 +24,7 @@ class Bot:
         if chat != user["id"]:
             return
         if callback:
+            self.screen.adopt(chat, message)
             data = callback.get("data", "").split(":")
             handler = self.admin if chat == self.admin_id else self.student
             handler.action(chat, data)

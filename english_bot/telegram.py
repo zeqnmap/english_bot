@@ -6,10 +6,11 @@ from urllib.request import Request, urlopen
 
 
 class TelegramError(Exception):
-    def __init__(self, code, retry_after=0):
+    def __init__(self, code, retry_after=0, description=''):
         super().__init__(f"Telegram API: {code}")
         self.code = code
         self.retry_after = retry_after
+        self.not_modified = code == 400 and "message is not modified" in description.lower()
 
 
 class Telegram:
@@ -30,22 +31,9 @@ class Telegram:
         except (URLError, OSError, ValueError):
             raise TelegramError("network") from None
         if not payload["ok"]:
-            raise TelegramError(payload["error_code"], payload.get("parameters", {}).get("retry_after", 0))
+            raise TelegramError(payload["error_code"], payload.get("parameters", {}).get("retry_after", 0),
+                                payload.get("description", ""))
         return payload["result"]
-
-    def send(self, chat, text, rows=(), photo=None):
-        keyboard = {"inline_keyboard": [
-            [{"text": label, "callback_data": action} for label, action in row]
-            for row in rows
-        ]}
-        if photo:
-            try:
-                return self.call("sendPhoto", chat_id=chat, photo=photo, caption=text,
-                                 reply_markup=keyboard)
-            except TelegramError as error:
-                if error.code != 400:
-                    raise
-        return self.call("sendMessage", chat_id=chat, text=text, reply_markup=keyboard)
 
     def ack(self, callback):
         try:

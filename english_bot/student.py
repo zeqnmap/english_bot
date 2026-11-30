@@ -2,15 +2,15 @@ from .content import BOOKS, cards, get_unit, index, questions, unit_label
 
 
 class Student:
-    def __init__(self, telegram, storage):
-        self.telegram = telegram
+    def __init__(self, screen, storage):
+        self.screen = screen
         self.storage = storage
 
     def home(self, chat):
         student = self.storage.student(chat)
         book_id = student["book"] if student else None
         if book_id not in BOOKS:
-            self.telegram.send(
+            self.screen.show(
                 chat, "👋 Привет! Ты в клубе английского.\n\n"
                       "Учитель назначит учебник и откроет материалы. "
                       "После этого нажми «🔄 Проверить доступ».",
@@ -36,7 +36,7 @@ class Student:
         else:
             lines.append("Учитель пока не открыл уроки.")
             rows.append([("🔄 Проверить доступ", "s")])
-        self.telegram.send(chat, "\n".join(lines), rows)
+        self.screen.show(chat, "\n".join(lines), rows)
 
     def unit_menu(self, chat, book, unit):
         uid = unit["id"]
@@ -57,7 +57,7 @@ class Student:
                 lines.append(f"Лучший тест: {result['best']} из {test_size}")
         rows.append([("↩ К урокам", "s")])
         lines.extend(["", "Повтори слова и правила или проверь себя в тесте."])
-        self.telegram.send(chat, "\n".join(lines), rows)
+        self.screen.show(chat, "\n".join(lines), rows)
 
     def review(self, chat, book, unit, args):
         uid = unit["id"]
@@ -95,12 +95,12 @@ class Student:
                 text += "\n\n«Знаю» — отметить. «Дальше» — оставить на потом."
                 choices.append(("✓ Знаю", f"{prefix}:known"))
             choices.append(("Дальше →", f"{prefix}:skip"))
-            self.telegram.send(chat, text, [choices, back], self.storage.image(book, uid, kind, item_id))
+            self.screen.show(chat, text, [choices, back], self.storage.image(book, uid, kind, item_id))
             return
         remaining = sum(item_id not in known[kind] for _, kind, item_id, _ in deck)
         text = (f"На сегодня всё. Карточек без отметки: {remaining}. Их можно повторить позже."
                 if remaining else "🎉 Все карточки отмечены. Можно проверить себя в тесте.")
-        self.telegram.send(chat, text, [back])
+        self.screen.show(chat, text, [back])
 
     def show_question(self, chat, book, unit, quiz, feedback=""):
         items = questions(book, unit)
@@ -115,7 +115,7 @@ class Student:
                 f"{question['prompt']}\n\nВыбери ответ.")
         if feedback:
             text = f"{feedback}\n\n{text}"
-        self.telegram.send(chat, text, rows, self.storage.image(book, unit["id"], "q", step))
+        self.screen.show(chat, text, rows, self.storage.image(book, unit["id"], "q", step))
 
     def quiz_action(self, chat, book, unit, action, args):
         items = questions(book, unit)
@@ -147,7 +147,7 @@ class Student:
         text += (f"\n\n🏁 Игра завершена! Результат: {score} из {len(items)}."
                  "\n🔁 Можешь сыграть ещё раз или вернуться к карточкам урока.")
         rows = [[("🔁 Сыграть ещё", f"q:{book}:{uid}"), ("↩️ К уроку", f"u:{book}:{uid}")]]
-        self.telegram.send(chat, text, rows)
+        self.screen.show(chat, text, rows)
 
     def action(self, chat, payload):
         if payload == ["s"]:
@@ -158,7 +158,7 @@ class Student:
         action, book, uid, *args = payload
         unit = get_unit(book, uid)
         if not unit or not self.storage.allowed(chat, book, uid):
-            self.telegram.send(chat, "🔒 Этот материал сейчас недоступен. Вернись к списку открытых уроков.", [[("📚 К урокам", "s")]])
+            self.screen.show(chat, "🔒 Этот материал сейчас недоступен. Вернись к списку открытых уроков.", [[("📚 К урокам", "s")]])
             return
         if action == "u":
             self.unit_menu(chat, book, unit)

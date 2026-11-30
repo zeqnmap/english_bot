@@ -5,13 +5,13 @@ KINDS = {"w": "🔤 Слова", "g": "🧩 Грамматика", "q": "🎮 В
 
 
 class Admin:
-    def __init__(self, telegram, storage, admin_id):
-        self.telegram = telegram
+    def __init__(self, screen, storage, admin_id):
+        self.screen = screen
         self.storage = storage
         self.admin_id = admin_id
 
     def home(self, chat):
-        self.telegram.send(chat, "🧑‍🏫 Панель преподавателя\n\n"
+        self.screen.show(chat, "🧑‍🏫 Панель преподавателя\n\n"
                            "👥 Ученики — назначить учебник, открыть урок или посмотреть прогресс.\n"
                            "🖼 Иллюстрации — добавить фото к карточке или вопросу.",
                            [[("👥 Ученики", "as:0"), ("🖼 Иллюстрации", "ab")]])
@@ -22,10 +22,10 @@ class Admin:
             self.home(chat)
         elif message.get("photo"):
             if self.storage.save_image(chat, message["photo"][-1]["file_id"]):
-                self.telegram.send(chat, "✅ Фото сохранено и появится в выбранной карточке или вопросе.",
+                self.screen.show(chat, "✅ Фото сохранено и появится в выбранной карточке или вопросе.",
                                    [[("🖼 К иллюстрациям", "ab")]])
             else:
-                self.telegram.send(chat, "🖼 Сначала откройте «Иллюстрации» и выберите, куда прикрепить фото.",
+                self.screen.show(chat, "🖼 Сначала откройте «Иллюстрации» и выберите, куда прикрепить фото.",
                                    [[("🖼 Иллюстрации", "ab")]])
 
     def students(self, chat, page):
@@ -42,7 +42,7 @@ class Admin:
         hint = ("👇 Выберите ученика, чтобы настроить доступ или посмотреть прогресс."
                 if students else "Попросите ученика отправить /start боту в личном чате.")
         text = f"👥 Ученики\n\n{hint}"
-        self.telegram.send(chat, text, rows)
+        self.screen.show(chat, text, rows)
 
     def profile(self, chat, student):
         sid = student["id"]
@@ -64,7 +64,7 @@ class Admin:
             hints.append("🔑 Здесь можно открыть уроки и проверить результаты.")
         rows.append([("↩️ К ученикам", "as:0")])
         text = "\n".join([f"👤 {student['name']} · {username}", f"ID {sid}", title, "", *hints])
-        self.telegram.send(chat, text, rows)
+        self.screen.show(chat, text, rows)
 
     def student_units(self, chat, student):
         sid, book = student["id"], student["book"]
@@ -81,7 +81,7 @@ class Admin:
         text = (f"🔑 {student['name']} · {BOOKS[book]['title']}\n\n"
                 "👇 Выберите урок, чтобы изменить доступ или посмотреть прогресс.\n"
                 "🔓 Открыт · 🔒 Закрыт")
-        self.telegram.send(chat, text, rows)
+        self.screen.show(chat, text, rows)
 
     def access(self, chat, student, unit, args):
         sid, book = student["id"], student["book"]
@@ -101,7 +101,7 @@ class Admin:
         lines.extend(["", hint])
         rows = [[(label, f"ad:{sid}:{book}:{uid}:{int(not opened)}")],
                 [("↩️ К урокам", f"au:{sid}")]]
-        self.telegram.send(chat, "\n".join(lines), rows)
+        self.screen.show(chat, "\n".join(lines), rows)
 
     def media(self, chat, action, args):
         book = args[0] if args else ""
@@ -109,12 +109,12 @@ class Admin:
             book = next(iter(BOOKS))
         if action == "ab" and not book:
             rows = [[(entry["title"], f"ab:{key}")] for key, entry in BOOKS.items()]
-            self.telegram.send(chat, "🖼 Иллюстрации\n\n👇 Выберите учебник для добавления фото.", rows + [[("↩️ В меню", "a")]])
+            self.screen.show(chat, "🖼 Иллюстрации\n\n👇 Выберите учебник для добавления фото.", rows + [[("↩️ В меню", "a")]])
         elif action == "ab" and book in BOOKS:
             rows = [[(unit_label(unit), f"am:{book}:{unit['id']}")] for unit in BOOKS[book]["units"]]
             back = ("↩️ В меню", "a") if len(BOOKS) == 1 else ("↩️ К учебникам", "ab")
             title = BOOKS[book]["title"]
-            self.telegram.send(chat, f"🖼 Иллюстрации · {title}\n\n👇 Выберите урок для добавления фото.",
+            self.screen.show(chat, f"🖼 Иллюстрации · {title}\n\n👇 Выберите урок для добавления фото.",
                                rows + [[back]])
         elif len(args) >= 2 and (unit := get_unit(book, args[1])):
             self.unit_media(chat, book, unit, action, args[2:])
@@ -125,7 +125,7 @@ class Admin:
             rows = [[(name, f"al:{book}:{uid}:{kind}:0")] for kind, name in KINDS.items()
                     if assets(book, unit, kind)]
             text = f"🖼 {unit_label(unit)}\n\n👇 Выберите, куда добавить фото: к слову, правилу или вопросу."
-            self.telegram.send(chat, text, rows + [[("↩️ К урокам", f"ab:{book}")]])
+            self.screen.show(chat, text, rows + [[("↩️ К урокам", f"ab:{book}")]])
             return
         if len(args) != 2 or args[0] not in KINDS:
             return
@@ -138,7 +138,7 @@ class Admin:
                     for i, item in enumerate(items[start:start + PAGE_SIZE], start)]
             rows += page_buttons(value, len(items), f"al:{book}:{uid}:{kind}")
             rows.append([("↩️ К уроку", f"am:{book}:{uid}")])
-            self.telegram.send(chat, f"{KINDS[kind]} · страница {value + 1}\n\n"
+            self.screen.show(chat, f"{KINDS[kind]} · страница {value + 1}\n\n"
                                "👇 Выберите карточку или вопрос для фото.", rows)
         if action not in {"ai", "at", "ax"} or not 0 <= value < len(items):
             return
@@ -146,7 +146,7 @@ class Admin:
         back = [("📋 К списку", f"al:{book}:{uid}:{kind}:{value // PAGE_SIZE}")]
         if action == "at":
             self.storage.set_target(chat, book, uid, kind, value)
-            self.telegram.send(chat, f"📎 Отправьте фото для «{label}» прямо сюда. Для отмены нажмите /cancel.")
+            self.screen.show(chat, f"📎 Отправьте фото для «{label}» прямо сюда. Для отмены нажмите /cancel.")
             return
         if action == "ax":
             self.storage.remove_image(book, uid, kind, value)
@@ -156,7 +156,7 @@ class Admin:
             rows.append([("🗑 Удалить фото", f"ax:{book}:{uid}:{kind}:{value}")])
         hint = ("🔄 Можно заменить или удалить фото." if photo
                 else "👇 Нажмите «Добавить фото», затем отправьте изображение в чат.")
-        self.telegram.send(chat, f"🖼 {label}\n\n{hint}", rows + [back], photo)
+        self.screen.show(chat, f"🖼 {label}\n\n{hint}", rows + [back], photo)
 
     def action(self, chat, payload):
         if chat != self.admin_id:
@@ -183,7 +183,7 @@ class Admin:
                 self.student_units(chat, self.storage.student(sid))
                 return
             rows = [[(book["title"], f"aa:{sid}:{key}")] for key, book in BOOKS.items()]
-            self.telegram.send(chat, f"📚 Учебник для {student['name']}\n\n👇 Нажмите на название, чтобы назначить учебник.",
+            self.screen.show(chat, f"📚 Учебник для {student['name']}\n\n👇 Нажмите на название, чтобы назначить учебник.",
                                rows + [[("↩️ К ученику", f"ap:{sid}")]])
         elif action == "au":
             self.student_units(chat, student)
