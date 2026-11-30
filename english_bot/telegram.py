@@ -46,6 +46,7 @@ class Telegram:
         self.call("getMe")
         self.call("setMyCommands", scope={"type": "all_private_chats"}, commands=[
             {"command": "start", "description": "В начало меню и к своему прогрессу"},
+            {"command": "help", "description": "Как пользоваться ботом"},
         ])
         self.call("setChatMenuButton", menu_button={"type": "commands"})
         logging.info("Telegram bot connected; command menu configured")

@@ -30,6 +30,10 @@ class Bot:
             handler.action(chat, data)
             return
         command = (message.get("text", "").split() or [""])[0].split("@")[0]
+        if command == "/help":
+            handler = self.admin if chat == self.admin_id else self.student
+            handler.help(chat)
+            return
         if chat == self.admin_id:
             self.admin.message(chat, message, command)
             return
