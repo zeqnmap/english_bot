@@ -6,7 +6,7 @@ class Student:
         self.screen = screen
         self.storage = storage
 
-    def home(self, chat):
+    def home(self, chat, *, after=None):
         student = self.storage.student(chat)
         book_id = student["book"] if student else None
         if book_id not in BOOKS:
@@ -14,7 +14,7 @@ class Student:
                 chat, "👋 Привет! Ты в клубе английского.\n\n"
                       "Учитель назначит учебник и откроет материалы. "
                       "После этого нажми «🔄 Проверить доступ».",
-                [[("🔄 Проверить доступ", "s")]],
+                [[("🔄 Проверить доступ", "s")]], after=after,
             )
             return
         book = BOOKS[book_id]
@@ -36,9 +36,9 @@ class Student:
         else:
             lines.append("Учитель пока не открыл уроки.")
             rows.append([("🔄 Проверить доступ", "s")])
-        self.screen.show(chat, "\n".join(lines), rows)
+        self.screen.show(chat, "\n".join(lines), rows, after=after)
 
-    def help(self, chat):
+    def help(self, chat, *, after=None):
         self.screen.show(
             chat,
             "❓ Как пользоваться ботом\n\n"
@@ -47,7 +47,7 @@ class Student:
             "а «Дальше» оставляет карточку на потом.\n"
             "3. Нажми «🎮 Пройти тест» и выбирай ответы. После каждого ответа будет объяснение.\n\n"
             "Чтобы вернуться в начало и посмотреть прогресс, выбери /start в меню Telegram.",
-            [[("↩ К урокам", "s")]],
+            [[("↩ К урокам", "s")]], after=after,
         )
 
     def unit_menu(self, chat, book, unit):

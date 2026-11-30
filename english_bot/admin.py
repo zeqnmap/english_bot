@@ -10,13 +10,13 @@ class Admin:
         self.storage = storage
         self.admin_id = admin_id
 
-    def home(self, chat):
+    def home(self, chat, *, after=None):
         self.screen.show(chat, "🧑‍🏫 Панель преподавателя\n\n"
                            "👥 Ученики — назначить учебник, открыть урок или посмотреть прогресс.\n"
                            "🖼 Иллюстрации — добавить фото к карточке или вопросу.",
-                           [[("👥 Ученики", "as:0"), ("🖼 Иллюстрации", "ab")]])
+                           [[("👥 Ученики", "as:0"), ("🖼 Иллюстрации", "ab")]], after=after)
 
-    def help(self, chat):
+    def help(self, chat, *, after=None):
         self.screen.show(
             chat,
             "❓ Как пользоваться панелью\n\n"
@@ -27,20 +27,21 @@ class Admin:
             "3. Чтобы добавить фото, откройте «🖼 Иллюстрации», выберите урок и карточку "
             "или вопрос. Нажмите «Добавить фото» и отправьте изображение в чат.\n\n"
             "Команда /start возвращает в панель.",
-            [[("↩ В панель", "a")]],
+            [[("↩ В панель", "a")]], after=after,
         )
 
     def message(self, chat, message, command):
+        after = message.get("message_id")
         if command in {"/start", "/menu", "/cancel"}:
             self.storage.cancel_target(chat)
-            self.home(chat)
+            self.home(chat, after=after)
         elif message.get("photo"):
             if self.storage.save_image(chat, message["photo"][-1]["file_id"]):
                 self.screen.show(chat, "✅ Фото сохранено и появится в выбранной карточке или вопросе.",
-                                   [[("🖼 К иллюстрациям", "ab")]])
+                                   [[("🖼 К иллюстрациям", "ab")]], after=after)
             else:
                 self.screen.show(chat, "🖼 Сначала откройте «Иллюстрации» и выберите, куда прикрепить фото.",
-                                   [[("🖼 Иллюстрации", "ab")]])
+                                   [[("🖼 Иллюстрации", "ab")]], after=after)
 
     def students(self, chat, page):
         if page < 0:

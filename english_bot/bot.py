@@ -32,7 +32,7 @@ class Bot:
         command = (message.get("text", "").split() or [""])[0].split("@")[0]
         if command == "/help":
             handler = self.admin if chat == self.admin_id else self.student
-            handler.help(chat)
+            handler.help(chat, after=message.get("message_id"))
             return
         if chat == self.admin_id:
             self.admin.message(chat, message, command)
@@ -40,4 +40,4 @@ class Bot:
         if command in {"/start", "/menu"}:
             name = " ".join(user[key] for key in ("first_name", "last_name") if user.get(key))
             self.storage.register(chat, name, user.get("username", ""))
-            self.student.home(chat)
+            self.student.home(chat, after=message.get("message_id"))

@@ -12,7 +12,7 @@ class Screen:
         if message.get("date") and self.storage.screen(chat) is None:
             self.storage.save_screen(chat, message["message_id"], message.get("photo"))
 
-    def show(self, chat, text, rows=(), photo=None):
+    def show(self, chat, text, rows=(), photo=None, *, after=None):
         keyboard = {"inline_keyboard": [
             [{"text": label, "callback_data": action} for label, action in row]
             for row in rows
@@ -20,7 +20,8 @@ class Screen:
         if photo and len(text.encode("utf-16-le")) // 2 > 1024:
             photo = None
         current = self.storage.screen(chat)
-        if current and (photo or not current["photo"]):
+        can_edit = current and (after is None or current["message"] > after)
+        if can_edit and (photo or not current["photo"]):
             target = {"chat_id": chat, "message_id": current["message"], "reply_markup": keyboard}
             try:
                 if photo:
