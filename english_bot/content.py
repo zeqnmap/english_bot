@@ -9,6 +9,8 @@ PAGE_SIZE = 8
 
 
 def unit_label(unit):
+    if "label" in unit:
+        return unit["label"]
     prefix = "" if unit["id"] == "i" else f"Unit {unit['id']} · "
     return prefix + unit["title"]
 

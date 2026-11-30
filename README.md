@@ -1,6 +1,22 @@
 # English Bot
 
-Telegram-бот для повторения английского. Включает введение и девять юнитов Solutions Pre-Intermediate. Ученик работает в личном чате и видит юниты, к которым преподаватель дал доступ.
+Telegram-бот для повторения английского. В каталоге девять учебников. Для каждого раздела есть подборка слов с русскими переводами, правила с примерами и тест из шести вопросов. Ученик работает в личном чате и видит юниты, к которым преподаватель дал доступ.
+
+## Учебники и приложения
+
+| Учебник | Разделы | Использованные материалы |
+| --- | --- | --- |
+| Solutions Pre-Intermediate | Введение, 1–9 | Student’s Book, 3rd Edition |
+| Solutions Intermediate | Введение, 1–9 | Student’s Book, 3rd Edition |
+| Family and Friends 3 | Starter, 1–15 | Class Book, 2nd Edition |
+| Focus 3 | 1–8 | Student’s Book, 2nd Edition, со встроенными Word Lists |
+| Focus 4 | 1–8 | Student’s Book и Word Store, 2nd Edition |
+| GoGetter 3 | 0–8 | Student’s Book |
+| GoGetter 4 | 0–8 | Student’s Book |
+| Metro Level 3 | Welcome, 1–8 | Student Book и Workbook в одном PDF |
+| English File Pre-Intermediate | File 1–12 | Student’s Book, 4th Edition, с Grammar Bank и Vocabulary Bank |
+
+Предоставленный Focus 3 Word Store относится к первому изданию. Темы и названия ряда юнитов различаются, поэтому лексика Focus 3 взята из Word Lists второго издания. Дубли PDF Focus 4 совпадают побайтово. Word Store и Workbook пополняют разделы соответствующих учебников по темам.
 
 ## Запуск
 

@@ -48,5 +48,2487 @@
     ["The device ___ invented in 1995.", ["is", "was", "has"], 1, "В пассиве Past Simple: was/were + третья форма."],
     ["«The screen has been repaired» — пассив в Present Perfect.", ["Правда", "Ложь"], 0, "Формула — has/have been + третья форма глагола."],
     ["The phone will ___ delivered tomorrow.", ["be", "been", "being"], 0, "Будущий пассив строим как will be + третья форма."]
+  ],
+  "focus3/1": [
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ the answer.",
+      [
+        "am knowing",
+        "know",
+        "knowing"
+      ],
+      1,
+      "Глаголы состояния know, need, believe и want обычно употребляем в простой форме. Некоторые глаголы, например think, меняют значение в Continuous.\nI know the answer."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ all morning and I still haven’t finished.",
+      [
+        "have reading",
+        "have been reading",
+        "am read"
+      ],
+      1,
+      "Have/has been + -ing. Подчёркиваем длительность продолжающегося или недавно закончившегося действия. Simple чаще подчёркивает результат.\nI have been reading all morning and I still haven’t finished."
+    ],
+    [
+      "В этом примере правильно использовано правило «Суффиксы существительных»?\nWe discussed the new invention.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Суффиксы -tion, -ment, -ness помогают образовать существительное. Например, invent → invention, improve → improvement.\nПравильный пример: We discussed the new invention."
+    ]
+  ],
+  "focus3/2": [
+    [
+      "Выбери пропущенное слово или выражение.\nWhile we ___, a deer ran across the road.",
+      [
+        "were driving",
+        "were drive",
+        "are driving"
+      ],
+      0,
+      "Past Simple передаёт ход событий, Past Continuous описывает фон, Past Perfect показывает более раннее событие.\nWhile we were driving, a deer ran across the road."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nShe stopped ___ and hasn’t smoked since.",
+      [
+        "smoked",
+        "smoking",
+        "to smoking"
+      ],
+      1,
+      "После decide используем to + начальная форма, после enjoy — -ing. Stop doing — прекратить действие, stop to do — остановиться ради другого действия.\nShe stopped smoking and hasn’t smoked since."
+    ],
+    [
+      "В этом примере правильно использовано правило «So, too, neither и either»?\n“I can swim.” “I can either.”",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Для согласия с утверждением используем so + вспомогательный глагол + подлежащее или подлежащее + вспомогательный глагол + too. В отрицании подходят neither/nor и not … either.\nПравильный пример: “I can swim.” “I can too.”"
+    ]
+  ],
+  "focus3/3": [
+    [
+      "Выбери пропущенное слово или выражение.\nHis lights are on and I can hear him talking inside. He ___ at home.",
+      [
+        "must being",
+        "must to be",
+        "must be"
+      ],
+      2,
+      "Must — уверенный вывод, might/may/could — возможность, can’t — уверенность, что это невозможно.\nHis lights are on and I can hear him talking inside. He must be at home."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nShe didn’t answer. She might ___ her phone at home.",
+      [
+        "have leave",
+        "have left",
+        "has left"
+      ],
+      1,
+      "Для предположения о прошлом: must/might/can’t + have + третья форма. Should have выражает критику или сожаление.\nShe didn’t answer. She might have left her phone at home."
+    ],
+    [
+      "В этом примере правильно использовано правило «Used to»?\nI didn’t used to like olives.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Used to + начальная форма описывает прежние привычки и состояния. В вопросе и отрицании с did пишем use to.\nПравильный пример: I didn’t use to like olives."
+    ]
+  ],
+  "focus3/4": [
+    [
+      "Выбери пропущенное слово или выражение.\nThe train ___ at 7 tomorrow, according to the timetable.",
+      [
+        "leaves",
+        "is leave",
+        "leave"
+      ],
+      0,
+      "Will — прогноз или спонтанное решение, going to — намерение или прогноз по признакам, Present Continuous — договорённость, Present Simple — расписание.\nThe train leaves at 7 tomorrow, according to the timetable."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nBy Friday we ___ the report.",
+      [
+        "will have finish",
+        "will have finished",
+        "will finishing"
+      ],
+      1,
+      "Will be + -ing — действие в процессе в будущем. Will have + третья форма — действие, завершённое к заданному моменту.\nBy Friday we will have finished the report."
+    ],
+    [
+      "В этом примере правильно использовано правило «Вопросительные хвостики»?\nYou know Kim, do you?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "После утверждения обычно ставим отрицательный хвостик, после отрицания — утвердительный. Используем подходящий вспомогательный глагол.\nПравильный пример: You know Kim, don’t you?"
+    ]
+  ],
+  "focus3/5": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe saw a dog. ___ dog followed us.",
+      [
+        "The",
+        "An",
+        "A"
+      ],
+      0,
+      "A/an вводит один предмет впервые. The указывает на конкретный или уже знакомый предмет. При обобщении во множественном числе артикль обычно опускаем.\nWe saw a dog. The dog followed us."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nMy aunt, ___ lives in Leeds, is visiting us.",
+      [
+        "who",
+        "that",
+        "what"
+      ],
+      0,
+      "Они добавляют необязательную информацию, отделяются запятыми и не используют that. Who — о людях, which — о вещах.\nMy aunt, who lives in Leeds, is visiting us."
+    ],
+    [
+      "В этом примере правильно использовано правило «Предлоги времени»?\nOur lesson starts at six o’clock.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "At — точное время, on — дни и даты, in — месяцы, годы и части дня.\nПравильный пример: Our lesson starts at six o’clock."
+    ]
+  ],
+  "focus3/6": [
+    [
+      "Выбери пропущенное слово или выражение.\nIf I had more time, I ___ Italian.",
+      [
+        "will learn yesterday",
+        "would learn",
+        "would to learn"
+      ],
+      1,
+      "Воображаемая ситуация: if + Past Simple, затем would + начальная форма.\nIf I had more time, I would learn Italian."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI wish I ___ more free time now.",
+      [
+        "having",
+        "have",
+        "had"
+      ],
+      2,
+      "Для желания изменить настоящее: wish/if only + Past Simple. Для сожалений о прошлом — Past Perfect.\nI wish I had more free time now."
+    ],
+    [
+      "В этом примере правильно использовано правило «Третье условное»?\nIf we’d left earlier, we would have caught the train.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "О прошлом, которое уже не изменить: if + had + третья форма, затем would have + третья форма.\nПравильный пример: If we’d left earlier, we would have caught the train."
+    ]
+  ],
+  "focus3/7": [
+    [
+      "Выбери пропущенное слово или выражение.\n“I will call.” → She said she ___ call.",
+      [
+        "would",
+        "had",
+        "will to"
+      ],
+      0,
+      "После said/told в прошлом настоящее часто заменяем прошедшим. Will → would, can → could. Tell требует адресата без to.\n“I will call.” → She said she would call."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nHe asked me where ___.",
+      [
+        "I lived",
+        "did I live",
+        "was I live"
+      ],
+      0,
+      "После asked используем порядок слов утверждения. Общий вопрос вводится if/whether.\nHe asked me where I lived."
+    ],
+    [
+      "В этом примере правильно использовано правило «Глаголы сообщения»?\nShe admitted taking the key.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Advise и persuade требуют адресата и to + глагол. После admit и deny обычно ставим -ing.\nПравильный пример: She admitted taking the key."
+    ]
+  ],
+  "focus3/8": [
+    [
+      "Выбери пропущенное слово или выражение.\nThe bridge ___ in 1998.",
+      [
+        "was built",
+        "were built",
+        "was build"
+      ],
+      0,
+      "Be в нужном времени + третья форма. Present Simple: am/is/are. Past Simple: was/were.\nThe bridge was built in 1998."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nThe form must ___ today.",
+      [
+        "be signed",
+        "be sign",
+        "been signed"
+      ],
+      0,
+      "Пассив сохраняет форму времени: has been repaired, is being repaired, must be repaired. С модальным глаголом используем be + третья форма.\nThe form must be signed today."
+    ],
+    [
+      "В этом примере правильно использовано правило «Have something done»?\nI had my phone repair yesterday.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Have + предмет + третья форма означает, что действие для нас выполняет другой человек.\nПравильный пример: I had my phone repaired yesterday."
+    ]
+  ],
+  "focus4/1": [
+    [
+      "Выбери пропущенное слово или выражение.\nWhen we were children, we would ___ here every evening.",
+      [
+        "played",
+        "to play",
+        "play"
+      ],
+      2,
+      "Present Simple описывает нынешние привычки, used to — прошлые привычки и состояния. Would подходит для повторявшихся действий в прошлом.\nWhen we were children, we would play here every evening."
+    ],
+    [
+      "В этом примере правильно использовано правило «Глагол + инфинитив или -ing»?\nShe stopped to smoking and hasn’t smoked since.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "После decide используем to + начальная форма, после enjoy — -ing. Stop doing — прекратить действие, stop to do — остановиться ради другого действия.\nПравильный пример: She stopped smoking and hasn’t smoked since."
+    ],
+    [
+      "«urge someone to do something» означает «настоятельно просить кого-то что-то сделать»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "urge someone to do something — настоятельно просить кого-то что-то сделать."
+    ]
+  ],
+  "focus4/2": [
+    [
+      "Выбери пропущенное слово или выражение.\nThey were tired because they ___ for hours.",
+      [
+        "had walking",
+        "had been walking",
+        "have been walk"
+      ],
+      1,
+      "Had + третья форма подчёркивает результат к моменту в прошлом. Had been + -ing подчёркивает длительность до этого момента.\nThey were tired because they had been walking for hours."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nA bakery is a place ___ you can buy bread.",
+      [
+        "when",
+        "where",
+        "who"
+      ],
+      1,
+      "Who — о людях, which — о вещах, where — о местах. That может заменять who или which в определительных придаточных.\nA bakery is a place where you can buy bread."
+    ],
+    [
+      "В этом примере правильно использовано правило «Неопределительные придаточные»?\nMy aunt, that lives in Leeds, is visiting us.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Они добавляют необязательную информацию, отделяются запятыми и не используют that. Who — о людях, which — о вещах.\nПравильный пример: My aunt, who lives in Leeds, is visiting us."
+    ]
+  ],
+  "focus4/3": [
+    [
+      "Выбери пропущенное слово или выражение.\nThe train ___ at 7 tomorrow, according to the timetable.",
+      [
+        "leaves",
+        "leave",
+        "is leave"
+      ],
+      0,
+      "Will — прогноз или спонтанное решение, going to — намерение или прогноз по признакам, Present Continuous — договорённость, Present Simple — расписание.\nThe train leaves at 7 tomorrow, according to the timetable."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nBy July she ___ here for ten years.",
+      [
+        "will have been working",
+        "will have working",
+        "will been working"
+      ],
+      0,
+      "Will have been + -ing показывает, сколько времени действие будет длиться к моменту в будущем.\nBy July she will have been working here for ten years."
+    ],
+    [
+      "В этом примере правильно использовано правило «Количество»?\nHow many apples did you buy?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Many/a few — с исчисляемыми во множественном числе, much/a little — с неисчисляемыми. A lot of подходит для обеих групп.\nПравильный пример: How many apples did you buy?"
+    ]
+  ],
+  "focus4/4": [
+    [
+      "Выбери пропущенное слово или выражение.\nYou know Kim, ___?",
+      [
+        "do you",
+        "isn’t you",
+        "don’t you"
+      ],
+      2,
+      "После утверждения обычно ставим отрицательный хвостик, после отрицания — утвердительный. Используем подходящий вспомогательный глагол.\nYou know Kim, don’t you?"
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\n“I’ve won a prize.” “___”",
+      [
+        "Have you?",
+        "Did you have?",
+        "Are you have?"
+      ],
+      0,
+      "Чтобы показать интерес, можно повторить вспомогательный глагол и местоимение. Утвердительное сообщение обычно вызывает утвердительный переспрос.\n“I’ve won a prize.” “Have you?”"
+    ],
+    [
+      "В этом примере правильно использовано правило «Модальные глаголы о прошлом»?\nShe didn’t answer. She might have left her phone at home.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Для предположения о прошлом: must/might/can’t + have + третья форма. Should have выражает критику или сожаление.\nПравильный пример: She didn’t answer. She might have left her phone at home."
+    ]
+  ],
+  "focus4/5": [
+    [
+      "Выбери пропущенное слово или выражение.\n“I will call.” → She said she ___ call.",
+      [
+        "had",
+        "would",
+        "will to"
+      ],
+      1,
+      "После said/told в прошлом настоящее часто заменяем прошедшим. Will → would, can → could. Tell требует адресата без to.\n“I will call.” → She said she would call."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nHe asked me where ___.",
+      [
+        "was I live",
+        "I lived",
+        "did I live"
+      ],
+      1,
+      "После asked используем порядок слов утверждения. Общий вопрос вводится if/whether.\nHe asked me where I lived."
+    ],
+    [
+      "В этом примере правильно использовано правило «Глаголы сообщения»?\nShe admitted to take the key.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Advise и persuade требуют адресата и to + глагол. После admit и deny обычно ставим -ing.\nПравильный пример: She admitted taking the key."
+    ]
+  ],
+  "focus4/6": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe won’t go hiking ___ the weather improves.",
+      [
+        "unless",
+        "so",
+        "because"
+      ],
+      0,
+      "Unless означает «если не». As long as и provided that означают «при условии, что». Even if — «даже если».\nWe won’t go hiking unless the weather improves."
+    ],
+    [
+      "В этом примере правильно использовано правило «Смешанные условные»?\nIf I’d taken that job, I would live abroad now.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Условие в прошлом может иметь результат сейчас: if + Past Perfect, затем would + начальная форма.\nПравильный пример: If I’d taken that job, I would live abroad now."
+    ],
+    [
+      "«voice recognition» означает «распознавание голоса»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "voice recognition — распознавание голоса."
+    ]
+  ],
+  "focus4/7": [
+    [
+      "Выбери пропущенное слово или выражение.\nThe form must ___ today.",
+      [
+        "be signed",
+        "be sign",
+        "been signed"
+      ],
+      0,
+      "Пассив сохраняет форму времени: has been repaired, is being repaired, must be repaired. С модальным глаголом используем be + третья форма.\nThe form must be signed today."
+    ],
+    [
+      "В этом примере правильно использовано правило «Пассив с глаголами сообщения»?\nShe is said to won several awards.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "It is said that … и подлежащее + is said to … позволяют передать распространённое мнение. Для более раннего действия — to have + третья форма.\nПравильный пример: She is said to have won several awards."
+    ],
+    [
+      "«data» означает «измерять»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "data — данные."
+    ]
+  ],
+  "focus4/8": [
+    [
+      "Выбери пропущенное слово или выражение.\nI wish I ___ more free time now.",
+      [
+        "having",
+        "have",
+        "had"
+      ],
+      2,
+      "Для желания изменить настоящее: wish/if only + Past Simple. Для сожалений о прошлом — Past Perfect.\nI wish I had more free time now."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nIt’s time you ___ to bed.",
+      [
+        "goes",
+        "went",
+        "will go"
+      ],
+      1,
+      "После It’s time + подлежащее используем Past Simple. Would rather + другое подлежащее + Past Simple выражает предпочтение.\nIt’s time you went to bed."
+    ],
+    [
+      "В этом примере правильно использовано правило «Выделение и инверсия»?\nNever have I seen such a view.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "It was … that/who выделяет часть предложения. После вынесенного Never или Rarely используем обратный порядок со вспомогательным глаголом.\nПравильный пример: Never have I seen such a view."
+    ]
+  ],
+  "gogetter3/0": [
+    [
+      "Выбери пропущенное слово или выражение.\nSam ___ chess every Friday.",
+      [
+        "is play",
+        "plays",
+        "play"
+      ],
+      1,
+      "Для фактов и регулярных действий. С he/she/it в утверждении добавляем -s или -es. В вопросе после does — основная форма.\nSam plays chess every Friday."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nHe ___ kind.",
+      [
+        "is always",
+        "is always does",
+        "always be"
+      ],
+      0,
+      "Always, usually, often, sometimes и never обычно стоят перед смысловым глаголом и после be.\nHe is always kind."
+    ],
+    [
+      "В этом примере правильно использовано правило «Порядок слов в вопросе»?\nWho did called you last night?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "С вопросительным словом обычно идёт вспомогательный глагол, затем подлежащее. Если who/what — подлежащее, do/did не нужны.\nПравильный пример: Who called you last night?"
+    ]
+  ],
+  "gogetter3/1": [
+    [
+      "Выбери пропущенное слово или выражение.\nLook! They ___ outside.",
+      [
+        "are playing",
+        "is playing",
+        "playing"
+      ],
+      0,
+      "Для действия сейчас: am/is/are + глагол на -ing. Отрицание — not после be.\nLook! They are playing outside."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ the answer.",
+      [
+        "am knowing",
+        "know",
+        "knowing"
+      ],
+      1,
+      "Глаголы состояния know, need, believe и want обычно употребляем в простой форме. Некоторые глаголы, например think, меняют значение в Continuous.\nI know the answer."
+    ],
+    [
+      "В этом примере правильно использовано правило «Present Simple»?\nSam plays chess every Friday.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Для фактов и регулярных действий. С he/she/it в утверждении добавляем -s или -es. В вопросе после does — основная форма.\nПравильный пример: Sam plays chess every Friday."
+    ]
+  ],
+  "gogetter3/2": [
+    [
+      "Выбери пропущенное слово или выражение.\nThis road is ___ than the old one.",
+      [
+        "more wider",
+        "wider",
+        "widest"
+      ],
+      1,
+      "У коротких прилагательных обычно -er, у длинных — more. Второй предмет вводим через than. Good → better.\nThis road is wider than the old one."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nIt’s the ___ mountain in the country.",
+      [
+        "highest",
+        "more high",
+        "higher"
+      ],
+      0,
+      "The + -est у коротких прилагательных, the most — у длинных. Good → best, bad → worst.\nIt’s the highest mountain in the country."
+    ],
+    [
+      "В этом примере правильно использовано правило «Too и enough»?\nThe water isn’t warm too to swim in.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Too стоит перед прилагательным. Enough ставим после прилагательного, но перед существительным.\nПравильный пример: The water isn’t warm enough to swim in."
+    ]
+  ],
+  "gogetter3/3": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe ___ a museum yesterday.",
+      [
+        "did visited",
+        "visited",
+        "visit"
+      ],
+      1,
+      "Для законченных событий в прошлом. Правильные глаголы получают -ed, у неправильных берём вторую форму. После didn’t возвращаем начальную форму.\nWe visited a museum yesterday."
+    ],
+    [
+      "В этом примере правильно использовано правило «Past Simple — вопросы»?\nDid they went camping?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Вопрос о прошлом: did + подлежащее + начальная форма глагола. В кратком ответе используем did или didn’t.\nПравильный пример: Did they go camping?"
+    ],
+    [
+      "«get bored» означает «ходить в пешие походы»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "get bored — заскучать."
+    ]
+  ],
+  "gogetter3/4": [
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ when the phone rang.",
+      [
+        "was cooking",
+        "am cooking",
+        "was cook"
+      ],
+      0,
+      "Действие в процессе в прошлом: was/were + -ing. Past Simple может обозначать событие, которое его прервало.\nI was cooking when the phone rang."
+    ],
+    [
+      "В этом примере правильно использовано правило «Наречия образа действия»?\nShe speaks English very good.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Наречие описывает, как выполняется действие. Обычно добавляем -ly, но good → well, fast остаётся fast.\nПравильный пример: She speaks English very well."
+    ],
+    [
+      "«printer» означает «отправить сообщение»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "printer — принтер."
+    ]
+  ],
+  "gogetter3/5": [
+    [
+      "Выбери пропущенное слово или выражение.\nYou ___ bring a pen. We’ll give you one.",
+      [
+        "don’t have to",
+        "mustn’t",
+        "had to"
+      ],
+      0,
+      "Have to означает необходимость. Don’t have to означает отсутствие необходимости. В прошлом употребляем had to.\nYou don’t have to bring a pen. We’ll give you one."
+    ],
+    [
+      "В этом примере правильно использовано правило «Should и ought to»?\nYou should to rest if you feel ill.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Для совета используем should + начальная форма или ought to + начальная форма.\nПравильный пример: You should rest if you feel ill."
+    ],
+    [
+      "«take medicine» означает «иметь порез»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "take medicine — принимать лекарство."
+    ]
+  ],
+  "gogetter3/6": [
+    [
+      "Выбери пропущенное слово или выражение.\nHave you ever ___ in a helicopter?",
+      [
+        "flew",
+        "fly",
+        "flown"
+      ],
+      2,
+      "Have/has + третья форма. Используем для опыта или результата, связанного с настоящим. Ever обычно в вопросах, never — об отсутствии опыта.\nHave you ever flown in a helicopter?"
+    ],
+    [
+      "В этом примере правильно использовано правило «Исчисляемые и неисчисляемые»?\nWould you like a rice?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Исчисляемые предметы можно сосчитать. Неисчисляемые слова вроде rice, water и bread обычно не имеют формы множественного числа.\nПравильный пример: Would you like some rice?"
+    ],
+    [
+      "«recipe» означает «ложка»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "recipe — рецепт."
+    ]
+  ],
+  "gogetter3/7": [
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ Rosa tomorrow. We’ve arranged the time and place.",
+      [
+        "am meeting",
+        "meet am",
+        "met"
+      ],
+      0,
+      "Для уже согласованной встречи или поездки используется am/is/are + -ing с указанием будущего времени.\nI am meeting Rosa tomorrow. We’ve arranged the time and place."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nYou ___ touch the paintings. It’s forbidden.",
+      [
+        "had to",
+        "don’t have to",
+        "mustn’t"
+      ],
+      2,
+      "Must выражает обязанность. Mustn’t означает запрет. После них идёт начальная форма.\nYou mustn’t touch the paintings. It’s forbidden."
+    ],
+    [
+      "В этом примере правильно использовано правило «Can — просьба и разрешение»?\nCan I to use your camera?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Can + начальная форма. Can I …? — просьба о разрешении, Can you …? — просьба что-то сделать.\nПравильный пример: Can I use your camera?"
+    ]
+  ],
+  "gogetter3/8": [
+    [
+      "Выбери пропущенное слово или выражение.\nI think our team ___.",
+      [
+        "will wins",
+        "will win",
+        "will to win"
+      ],
+      1,
+      "Will + начальная форма подходит для прогнозов и решений в момент разговора. Won’t — отрицание.\nI think our team will win."
+    ],
+    [
+      "В этом примере правильно использовано правило «Порядок слов в вопросе»?\nWho called you last night?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "С вопросительным словом обычно идёт вспомогательный глагол, затем подлежащее. Если who/what — подлежащее, do/did не нужны.\nПравильный пример: Who called you last night?"
+    ],
+    [
+      "«agree» означает «приходить вовремя»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "agree — соглашаться."
+    ]
+  ],
+  "gogetter4/0": [
+    [
+      "Выбери пропущенное слово или выражение.\nSam ___ chess every Friday.",
+      [
+        "plays",
+        "play",
+        "is play"
+      ],
+      0,
+      "Для фактов и регулярных действий. С he/she/it в утверждении добавляем -s или -es. В вопросе после does — основная форма.\nSam plays chess every Friday."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nLook! They ___ outside.",
+      [
+        "playing",
+        "is playing",
+        "are playing"
+      ],
+      2,
+      "Для действия сейчас: am/is/are + глагол на -ing. Отрицание — not после be.\nLook! They are playing outside."
+    ],
+    [
+      "В этом примере правильно использовано правило «Действия и состояния»?\nI know the answer.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Глаголы состояния know, need, believe и want обычно употребляем в простой форме. Некоторые глаголы, например think, меняют значение в Continuous.\nПравильный пример: I know the answer."
+    ]
+  ],
+  "gogetter4/1": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe ___ a museum yesterday.",
+      [
+        "visit",
+        "visited",
+        "did visited"
+      ],
+      1,
+      "Для законченных событий в прошлом. Правильные глаголы получают -ed, у неправильных берём вторую форму. После didn’t возвращаем начальную форму.\nWe visited a museum yesterday."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ when the phone rang.",
+      [
+        "was cook",
+        "was cooking",
+        "am cooking"
+      ],
+      1,
+      "Действие в процессе в прошлом: was/were + -ing. Past Simple может обозначать событие, которое его прервало.\nI was cooking when the phone rang."
+    ],
+    [
+      "В этом примере правильно использовано правило «Отрицательные приставки»?\nThe road is closed, so it’s unpossible to drive through.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Un-, in-, im-, ir-, il- и dis- могут дать противоположное значение. Форму запоминают вместе со словом.\nПравильный пример: The road is closed, so it’s impossible to drive through."
+    ]
+  ],
+  "gogetter4/2": [
+    [
+      "Выбери пропущенное слово или выражение.\nYou ___ bring a pen. We’ll give you one.",
+      [
+        "mustn’t",
+        "don’t have to",
+        "had to"
+      ],
+      1,
+      "Have to означает необходимость. Don’t have to означает отсутствие необходимости. В прошлом употребляем had to.\nYou don’t have to bring a pen. We’ll give you one."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nYou ___ touch the paintings. It’s forbidden.",
+      [
+        "had to",
+        "don’t have to",
+        "mustn’t"
+      ],
+      2,
+      "Must выражает обязанность. Mustn’t означает запрет. После них идёт начальная форма.\nYou mustn’t touch the paintings. It’s forbidden."
+    ],
+    [
+      "В этом примере правильно использовано правило «Could и had to»?\nAt five, she can swim. She learned when she was four.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Could описывает способность в прошлом. Had to выражает обязанность в прошлом.\nПравильный пример: At five, she could swim. She learned when she was four."
+    ]
+  ],
+  "gogetter4/3": [
+    [
+      "Выбери пропущенное слово или выражение.\nHave you ever ___ in a helicopter?",
+      [
+        "fly",
+        "flew",
+        "flown"
+      ],
+      2,
+      "Have/has + третья форма. Используем для опыта или результата, связанного с настоящим. Ever обычно в вопросах, never — об отсутствии опыта.\nHave you ever flown in a helicopter?"
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nWe haven’t booked the tickets ___.",
+      [
+        "ever",
+        "yet",
+        "just"
+      ],
+      1,
+      "Just и already обычно идут между have/has и третьей формой. Yet идёт в конце вопроса или отрицания.\nWe haven’t booked the tickets yet."
+    ],
+    [
+      "В этом примере правильно использовано правило «Составные слова»?\nIt’s a ten-minute walk.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Два слова могут называть один предмет: film star, school bus. У многих составных прилагательных перед существительным ставится дефис.\nПравильный пример: It’s a ten-minute walk."
+    ]
+  ],
+  "gogetter4/4": [
+    [
+      "Выбери пропущенное слово или выражение.\nI’ve lived here ___ 2020.",
+      [
+        "since",
+        "for",
+        "during"
+      ],
+      0,
+      "Для действия, начавшегося в прошлом и продолжающегося сейчас, используем Present Perfect. For показывает длительность, since — момент начала.\nI’ve lived here since 2020."
+    ],
+    [
+      "В этом примере правильно использовано правило «Present Perfect и Past Simple»?\nI went there last summer.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "С yesterday, last week и другими завершёнными периодами используем Past Simple. Для опыта без указания такого момента подходит Present Perfect.\nПравильный пример: I went there last summer."
+    ],
+    [
+      "«primary school» означает «рецензия на книгу»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "primary school — начальная школа."
+    ]
+  ],
+  "gogetter4/5": [
+    [
+      "Выбери пропущенное слово или выражение.\nLook at those clouds! It ___.",
+      [
+        "is going to rain",
+        "going rain",
+        "going to rain"
+      ],
+      0,
+      "Am/is/are going to + начальная форма выражает намерение или прогноз по видимым признакам.\nLook at those clouds! It is going to rain."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI think our team ___.",
+      [
+        "will win",
+        "will wins",
+        "will to win"
+      ],
+      0,
+      "Will + начальная форма подходит для прогнозов и решений в момент разговора. Won’t — отрицание.\nI think our team will win."
+    ],
+    [
+      "В этом примере правильно использовано правило «Определительные придаточные»?\nA bakery is a place where you can buy bread.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Who — о людях, which — о вещах, where — о местах. That может заменять who или which в определительных придаточных.\nПравильный пример: A bakery is a place where you can buy bread."
+    ]
+  ],
+  "gogetter4/6": [
+    [
+      "Выбери пропущенное слово или выражение.\nIf it rains, we ___ home.",
+      [
+        "will staying",
+        "will stays",
+        "will stay"
+      ],
+      2,
+      "Реальное условие на будущее: if + Present Simple, затем will + начальная форма.\nIf it rains, we will stay home."
+    ],
+    [
+      "В этом примере правильно использовано правило «Глагол + инфинитив или -ing»?\nShe stopped to smoking and hasn’t smoked since.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "После decide используем to + начальная форма, после enjoy — -ing. Stop doing — прекратить действие, stop to do — остановиться ради другого действия.\nПравильный пример: She stopped smoking and hasn’t smoked since."
+    ],
+    [
+      "«million» означает «миллион»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "million — миллион."
+    ]
+  ],
+  "gogetter4/7": [
+    [
+      "Выбери пропущенное слово или выражение.\nThe bridge ___ in 1998.",
+      [
+        "were built",
+        "was built",
+        "was build"
+      ],
+      1,
+      "Be в нужном времени + третья форма. Present Simple: am/is/are. Past Simple: was/were.\nThe bridge was built in 1998."
+    ],
+    [
+      "В этом примере правильно использовано правило «Порядок слов во фразовых глаголах»?\nPlease turn off it.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "У разделяемого глагола местоимение ставим между глаголом и частицей. Неразделяемые выражения вроде look after сохраняют порядок.\nПравильный пример: Please turn it off."
+    ],
+    [
+      "«shut down» означает «настраивать»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "shut down — выключать."
+    ]
+  ],
+  "gogetter4/8": [
+    [
+      "Выбери пропущенное слово или выражение.\nMy parents let me ___ up late on Fridays.",
+      [
+        "to stay",
+        "staying",
+        "stay"
+      ],
+      2,
+      "Be allowed to + глагол означает иметь разрешение. После let и make в активной форме: дополнение + глагол без to.\nMy parents let me stay up late on Fridays."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nSam ___ chess every Friday.",
+      [
+        "plays",
+        "is play",
+        "play"
+      ],
+      0,
+      "Для фактов и регулярных действий. С he/she/it в утверждении добавляем -s или -es. В вопросе после does — основная форма.\nSam plays chess every Friday."
+    ],
+    [
+      "В этом примере правильно использовано правило «Past Simple»?\nWe visited a museum yesterday.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Для законченных событий в прошлом. Правильные глаголы получают -ed, у неправильных берём вторую форму. После didn’t возвращаем начальную форму.\nПравильный пример: We visited a museum yesterday."
+    ]
+  ],
+  "family3/0": [
+    [
+      "Выбери пропущенное слово или выражение.\nThey ___ from Australia.",
+      [
+        "am",
+        "is",
+        "are"
+      ],
+      2,
+      "С I ставим am, с he/she/it — is, с you/we/they — are. В вопросе форма be стоит перед подлежащим.\nThey are from Australia."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nMy brother ___ a bike.",
+      [
+        "has got",
+        "is got",
+        "have got"
+      ],
+      0,
+      "О наличии говорим have got. С he/she/it употребляем has got.\nMy brother has got a bike."
+    ],
+    [
+      "В этом примере правильно использовано правило «Притяжательные слова»?\nThe girls have a kite. This is their kite.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Перед существительным: my — мой, your — твой, his — его, her — её, our — наш, their — их.\nПравильный пример: The girls have a kite. This is their kite."
+    ]
+  ],
+  "family3/1": [
+    [
+      "Выбери пропущенное слово или выражение.\nThey ___ from Australia.",
+      [
+        "am",
+        "is",
+        "are"
+      ],
+      2,
+      "С I ставим am, с he/she/it — is, с you/we/they — are. В вопросе форма be стоит перед подлежащим.\nThey are from Australia."
+    ],
+    [
+      "В этом примере правильно использовано правило «Глагол be»?\nThey are from Australia.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "С I ставим am, с he/she/it — is, с you/we/they — are. В вопросе форма be стоит перед подлежащим.\nПравильный пример: They are from Australia."
+    ],
+    [
+      "«from» означает «из»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "from — из."
+    ]
+  ],
+  "family3/2": [
+    [
+      "Выбери пропущенное слово или выражение.\nDoes he like ___ chess?",
+      [
+        "plays",
+        "play",
+        "playing"
+      ],
+      2,
+      "Названия любимых занятий можно выразить глаголом на -ing после like. С he/she/it в вопросе используем does.\nDoes he like playing chess?"
+    ],
+    [
+      "В этом примере правильно использовано правило «Вопросы в Present Simple»?\nDoes she live near here?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Do или does ставим перед подлежащим. После do/does используем начальную форму глагола.\nПравильный пример: Does she live near here?"
+    ],
+    [
+      "«weekend» означает «выходные»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "weekend — выходные."
+    ]
+  ],
+  "family3/3": [
+    [
+      "Выбери пропущенное слово или выражение.\nThe girls have a kite. This is ___ kite.",
+      [
+        "his",
+        "their",
+        "our"
+      ],
+      1,
+      "Перед существительным: my — мой, your — твой, his — его, her — её, our — наш, their — их.\nThe girls have a kite. This is their kite."
+    ],
+    [
+      "В этом примере правильно использовано правило «Can — просьба и разрешение»?\nCan I to use your camera?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Can + начальная форма. Can I …? — просьба о разрешении, Can you …? — просьба что-то сделать.\nПравильный пример: Can I use your camera?"
+    ],
+    [
+      "«collect» означает «коллекционировать»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "collect — коллекционировать."
+    ]
+  ],
+  "family3/4": [
+    [
+      "Выбери пропущенное слово или выражение.\nLook! They ___ outside.",
+      [
+        "is playing",
+        "playing",
+        "are playing"
+      ],
+      2,
+      "Для действия сейчас: am/is/are + глагол на -ing. Отрицание — not после be.\nLook! They are playing outside."
+    ],
+    [
+      "В этом примере правильно использовано правило «Present Continuous»?\nLook! They are playing outside.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Для действия сейчас: am/is/are + глагол на -ing. Отрицание — not после be.\nПравильный пример: Look! They are playing outside."
+    ],
+    [
+      "«water sports» означает «на каникулах»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "water sports — водные виды спорта."
+    ]
+  ],
+  "family3/5": [
+    [
+      "Выбери пропущенное слово или выражение.\n___ the monkey eating a banana?",
+      [
+        "Does",
+        "Is",
+        "Has"
+      ],
+      1,
+      "В вопросе am/is/are ставим перед подлежащим. В кратком ответе повторяем форму be.\nIs the monkey eating a banana?"
+    ],
+    [
+      "В этом примере правильно использовано правило «Present Continuous — вопросы»?\nIs the monkey eating a banana?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "В вопросе am/is/are ставим перед подлежащим. В кратком ответе повторяем форму be.\nПравильный пример: Is the monkey eating a banana?"
+    ],
+    [
+      "«funny» означает «смешной»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "funny — смешной."
+    ]
+  ],
+  "family3/6": [
+    [
+      "Выбери пропущенное слово или выражение.\nSam ___ chess every Friday.",
+      [
+        "is play",
+        "plays",
+        "play"
+      ],
+      1,
+      "Для фактов и регулярных действий. С he/she/it в утверждении добавляем -s или -es. В вопросе после does — основная форма.\nSam plays chess every Friday."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\n___ she live near here?",
+      [
+        "Has",
+        "Does",
+        "Is"
+      ],
+      1,
+      "Do или does ставим перед подлежащим. После do/does используем начальную форму глагола.\nDoes she live near here?"
+    ],
+    [
+      "В этом примере правильно использовано правило «Предлоги времени»?\nOur lesson starts on six o’clock.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "At — точное время, on — дни и даты, in — месяцы, годы и части дня.\nПравильный пример: Our lesson starts at six o’clock."
+    ]
+  ],
+  "family3/7": [
+    [
+      "Выбери пропущенное слово или выражение.\nHe ___ kind.",
+      [
+        "is always does",
+        "is always",
+        "always be"
+      ],
+      1,
+      "Always, usually, often, sometimes и never обычно стоят перед смысловым глаголом и после be.\nHe is always kind."
+    ],
+    [
+      "В этом примере правильно использовано правило «Предлоги времени»?\nOur lesson starts at six o’clock.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "At — точное время, on — дни и даты, in — месяцы, годы и части дня.\nПравильный пример: Our lesson starts at six o’clock."
+    ],
+    [
+      "«at the mall» означает «в торговом центре»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "at the mall — в торговом центре."
+    ]
+  ],
+  "family3/8": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe don’t have ___ milk.",
+      [
+        "a",
+        "any",
+        "an"
+      ],
+      1,
+      "A/an — с одним исчисляемым предметом. Some обычно в утверждениях и предложениях угоститься, any — в отрицаниях и обычных вопросах.\nWe don’t have any milk."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nWould you like ___ rice?",
+      [
+        "some",
+        "a",
+        "an"
+      ],
+      0,
+      "Исчисляемые предметы можно сосчитать. Неисчисляемые слова вроде rice, water и bread обычно не имеют формы множественного числа.\nWould you like some rice?"
+    ],
+    [
+      "В этом примере правильно использовано правило «Would like»?\nI’d like melon a, please.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Вежливо выражаем желание словами would like. Перед существительным можно поставить a/an или some, а перед глаголом — to.\nПравильный пример: I’d like a melon, please."
+    ]
+  ],
+  "family3/9": [
+    [
+      "Выбери пропущенное слово или выражение.\nThis road is ___ than the old one.",
+      [
+        "widest",
+        "wider",
+        "more wider"
+      ],
+      1,
+      "У коротких прилагательных обычно -er, у длинных — more. Второй предмет вводим через than. Good → better.\nThis road is wider than the old one."
+    ],
+    [
+      "В этом примере правильно использовано правило «Превосходная степень»?\nIt’s the higher mountain in the country.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "The + -est у коротких прилагательных, the most — у длинных. Good → best, bad → worst.\nПравильный пример: It’s the highest mountain in the country."
+    ],
+    [
+      "«Mount Everest» означает «Тихий океан»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Mount Everest — гора Эверест."
+    ]
+  ],
+  "family3/10": [
+    [
+      "Выбери пропущенное слово или выражение.\nYou ___ touch the paintings. It’s forbidden.",
+      [
+        "mustn’t",
+        "don’t have to",
+        "had to"
+      ],
+      0,
+      "Must выражает обязанность. Mustn’t означает запрет. После них идёт начальная форма.\nYou mustn’t touch the paintings. It’s forbidden."
+    ],
+    [
+      "В этом примере правильно использовано правило «Can — просьба и разрешение»?\nCan I use your camera?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Can + начальная форма. Can I …? — просьба о разрешении, Can you …? — просьба что-то сделать.\nПравильный пример: Can I use your camera?"
+    ],
+    [
+      "«library rules» означает «идти по дорожке»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "library rules — правила поведения в библиотеке."
+    ]
+  ],
+  "family3/11": [
+    [
+      "Выбери пропущенное слово или выражение.\nThere ___ two shops here fifty years ago.",
+      [
+        "is",
+        "was",
+        "were"
+      ],
+      2,
+      "There was употребляем с одним предметом или неисчисляемым. There were — с несколькими предметами.\nThere were two shops here fifty years ago."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nWe don’t have ___ milk.",
+      [
+        "any",
+        "an",
+        "a"
+      ],
+      0,
+      "A/an — с одним исчисляемым предметом. Some обычно в утверждениях и предложениях угоститься, any — в отрицаниях и обычных вопросах.\nWe don’t have any milk."
+    ],
+    [
+      "В этом примере правильно использовано правило «Lots of»?\nThere were much buses in the city.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Lots of подходит и для неисчисляемых существительных, и для исчисляемых во множественном числе.\nПравильный пример: There were lots of buses in the city."
+    ]
+  ],
+  "family3/12": [
+    [
+      "Выбери пропущенное слово или выражение.\nMy grandparents ___ at home yesterday.",
+      [
+        "was",
+        "are tomorrow",
+        "were"
+      ],
+      2,
+      "I/he/she/it + was, you/we/they + were. Для отрицания используем wasn’t или weren’t.\nMy grandparents were at home yesterday."
+    ],
+    [
+      "В этом примере правильно использовано правило «Had — прошедшая форма have»?\nWe have yesterday a maths lesson yesterday.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Во всех лицах have в прошедшем времени меняется на had. После didn’t используется форма have.\nПравильный пример: We had a maths lesson yesterday."
+    ],
+    [
+      "«when I was five» означает «шумный»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "when I was five — когда мне было пять."
+    ]
+  ],
+  "family3/13": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe ___ a museum yesterday.",
+      [
+        "did visited",
+        "visit",
+        "visited"
+      ],
+      2,
+      "Для законченных событий в прошлом. Правильные глаголы получают -ed, у неправильных берём вторую форму. После didn’t возвращаем начальную форму.\nWe visited a museum yesterday."
+    ],
+    [
+      "В этом примере правильно использовано правило «Указатели прошлого»?\nWe moved here two years ago.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Yesterday и last week обычно идут без предлога. Ago стоит после выражения длительности.\nПравильный пример: We moved here two years ago."
+    ],
+    [
+      "«thousands of years ago» означает «тысячи лет назад»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "thousands of years ago — тысячи лет назад."
+    ]
+  ],
+  "family3/14": [
+    [
+      "Выбери пропущенное слово или выражение.\nDid they ___ camping?",
+      [
+        "going",
+        "go",
+        "went"
+      ],
+      1,
+      "Вопрос о прошлом: did + подлежащее + начальная форма глагола. В кратком ответе используем did или didn’t.\nDid they go camping?"
+    ],
+    [
+      "В этом примере правильно использовано правило «Порядок слов в вопросе»?\nWho called you last night?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "С вопросительным словом обычно идёт вспомогательный глагол, затем подлежащее. Если who/what — подлежащее, do/did не нужны.\nПравильный пример: Who called you last night?"
+    ],
+    [
+      "«eat» означает «есть»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "eat — есть."
+    ]
+  ],
+  "family3/15": [
+    [
+      "Выбери пропущенное слово или выражение.\nLook at those clouds! It ___.",
+      [
+        "going to rain",
+        "is going to rain",
+        "going rain"
+      ],
+      1,
+      "Am/is/are going to + начальная форма выражает намерение или прогноз по видимым признакам.\nLook at those clouds! It is going to rain."
+    ],
+    [
+      "В этом примере правильно использовано правило «Be going to»?\nLook at those clouds! It is going to rain.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Am/is/are going to + начальная форма выражает намерение или прогноз по видимым признакам.\nПравильный пример: Look at those clouds! It is going to rain."
+    ],
+    [
+      "«next year» означает «в следующем году»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "next year — в следующем году."
+    ]
+  ],
+  "metro3/0": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe ___ a museum yesterday.",
+      [
+        "visited",
+        "visit",
+        "did visited"
+      ],
+      0,
+      "Для законченных событий в прошлом. Правильные глаголы получают -ed, у неправильных берём вторую форму. После didn’t возвращаем начальную форму.\nWe visited a museum yesterday."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nThis road is ___ than the old one.",
+      [
+        "widest",
+        "wider",
+        "more wider"
+      ],
+      1,
+      "У коротких прилагательных обычно -er, у длинных — more. Второй предмет вводим через than. Good → better.\nThis road is wider than the old one."
+    ],
+    [
+      "В этом примере правильно использовано правило «Превосходная степень»?\nIt’s the higher mountain in the country.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "The + -est у коротких прилагательных, the most — у длинных. Good → best, bad → worst.\nПравильный пример: It’s the highest mountain in the country."
+    ]
+  ],
+  "metro3/1": [
+    [
+      "Выбери пропущенное слово или выражение.\nI enjoy ___ on the train.",
+      [
+        "reading",
+        "read",
+        "to read"
+      ],
+      0,
+      "После enjoy, avoid и finish используем -ing. Эта форма также может быть подлежащим или идти после предлога.\nI enjoy reading on the train."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nThey decided ___ for the bus.",
+      [
+        "waiting",
+        "waited",
+        "to wait"
+      ],
+      2,
+      "После want, hope и decide ставим to + начальная форма. To-инфинитив может указывать цель.\nThey decided to wait for the bus."
+    ],
+    [
+      "В этом примере правильно использовано правило «Глагол + инфинитив или -ing»?\nShe stopped smoking and hasn’t smoked since.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "После decide используем to + начальная форма, после enjoy — -ing. Stop doing — прекратить действие, stop to do — остановиться ради другого действия.\nПравильный пример: She stopped smoking and hasn’t smoked since."
+    ]
+  ],
+  "metro3/2": [
+    [
+      "Выбери пропущенное слово или выражение.\nMy parents let me ___ up late on Fridays.",
+      [
+        "to stay",
+        "staying",
+        "stay"
+      ],
+      2,
+      "Be allowed to + глагол означает иметь разрешение. После let и make в активной форме: дополнение + глагол без to.\nMy parents let me stay up late on Fridays."
+    ],
+    [
+      "В этом примере правильно использовано правило «Нулевое условное»?\nWhen ice gets warm, it is melt.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Для закономерностей: if/when + Present Simple, затем Present Simple.\nПравильный пример: When ice gets warm, it melts."
+    ],
+    [
+      "«make an excuse» означает «попасть в неприятности»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "make an excuse — придумать оправдание."
+    ]
+  ],
+  "metro3/3": [
+    [
+      "Выбери пропущенное слово или выражение.\nI think our team ___.",
+      [
+        "will to win",
+        "will win",
+        "will wins"
+      ],
+      1,
+      "Will + начальная форма подходит для прогнозов и решений в момент разговора. Won’t — отрицание.\nI think our team will win."
+    ],
+    [
+      "В этом примере правильно использовано правило «Be going to»?\nLook at those clouds! It going to rain.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Am/is/are going to + начальная форма выражает намерение или прогноз по видимым признакам.\nПравильный пример: Look at those clouds! It is going to rain."
+    ],
+    [
+      "«clean up» означает «очищать»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "clean up — очищать."
+    ]
+  ],
+  "metro3/4": [
+    [
+      "Выбери пропущенное слово или выражение.\nIf it rains, we ___ home.",
+      [
+        "will staying",
+        "will stay",
+        "will stays"
+      ],
+      1,
+      "Реальное условие на будущее: if + Present Simple, затем will + начальная форма.\nIf it rains, we will stay home."
+    ],
+    [
+      "В этом примере правильно использовано правило «Предположения о настоящем»?\nHis lights are on and I can hear him talking inside. He must to be at home.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Must — уверенный вывод, might/may/could — возможность, can’t — уверенность, что это невозможно.\nПравильный пример: His lights are on and I can hear him talking inside. He must be at home."
+    ],
+    [
+      "«investigation» означает «расследование»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "investigation — расследование."
+    ]
+  ],
+  "metro3/5": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe haven’t booked the tickets ___.",
+      [
+        "yet",
+        "ever",
+        "just"
+      ],
+      0,
+      "Just и already обычно идут между have/has и третьей формой. Yet идёт в конце вопроса или отрицания.\nWe haven’t booked the tickets yet."
+    ],
+    [
+      "В этом примере правильно использовано правило «Used to»?\nI didn’t used to like olives.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Used to + начальная форма описывает прежние привычки и состояния. В вопросе и отрицании с did пишем use to.\nПравильный пример: I didn’t use to like olives."
+    ],
+    [
+      "«have an argument» означает «улыбаться»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "have an argument — поссориться."
+    ]
+  ],
+  "metro3/6": [
+    [
+      "Выбери пропущенное слово или выражение.\nThis soup tastes ___.",
+      [
+        "deliciously",
+        "a deliciously",
+        "delicious"
+      ],
+      2,
+      "После look, sound, smell, taste и feel можно поставить прилагательное. Перед существительным обычно используем like.\nThis soup tastes delicious."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI’ve lived here ___ 2020.",
+      [
+        "for",
+        "since",
+        "during"
+      ],
+      1,
+      "Для действия, начавшегося в прошлом и продолжающегося сейчас, используем Present Perfect. For показывает длительность, since — момент начала.\nI’ve lived here since 2020."
+    ],
+    [
+      "В этом примере правильно использовано правило «Present Perfect и Past Simple»?\nI have gone there last summer.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "С yesterday, last week и другими завершёнными периодами используем Past Simple. Для опыта без указания такого момента подходит Present Perfect.\nПравильный пример: I went there last summer."
+    ]
+  ],
+  "metro3/7": [
+    [
+      "Выбери пропущенное слово или выражение.\nIf I had more time, I ___ Italian.",
+      [
+        "would learn",
+        "would to learn",
+        "will learn yesterday"
+      ],
+      0,
+      "Воображаемая ситуация: if + Past Simple, затем would + начальная форма.\nIf I had more time, I would learn Italian."
+    ],
+    [
+      "В этом примере правильно использовано правило «Should и ought to»?\nYou should to rest if you feel ill.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Для совета используем should + начальная форма или ought to + начальная форма.\nПравильный пример: You should rest if you feel ill."
+    ],
+    [
+      "«secondhand store» означает «бездомный человек»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "secondhand store — магазин подержанных вещей."
+    ]
+  ],
+  "metro3/8": [
+    [
+      "Выбери пропущенное слово или выражение.\nA bakery is a place ___ you can buy bread.",
+      [
+        "when",
+        "where",
+        "who"
+      ],
+      1,
+      "Who — о людях, which — о вещах, where — о местах. That может заменять who или which в определительных придаточных.\nA bakery is a place where you can buy bread."
+    ],
+    [
+      "В этом примере правильно использовано правило «Порядок слов в вопросе»?\nWho did called you last night?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "С вопросительным словом обычно идёт вспомогательный глагол, затем подлежащее. Если who/what — подлежащее, do/did не нужны.\nПравильный пример: Who called you last night?"
+    ],
+    [
+      "«poster» означает «уличное искусство»?",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "poster — плакат."
+    ]
+  ],
+  "solutions-int/i": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe ___ a museum yesterday.",
+      [
+        "visited",
+        "visit",
+        "did visited"
+      ],
+      0,
+      "Для законченных событий в прошлом. Правильные глаголы получают -ed, у неправильных берём вторую форму. После didn’t возвращаем начальную форму.\nWe visited a museum yesterday."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nSam ___ chess every Friday.",
+      [
+        "play",
+        "plays",
+        "is play"
+      ],
+      1,
+      "Для фактов и регулярных действий. С he/she/it в утверждении добавляем -s или -es. В вопросе после does — основная форма.\nSam plays chess every Friday."
+    ],
+    [
+      "В этом примере правильно использовано правило «Present Continuous»?\nLook! They are playing outside.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Для действия сейчас: am/is/are + глагол на -ing. Отрицание — not после be.\nПравильный пример: Look! They are playing outside."
+    ]
+  ],
+  "solutions-int/1": [
+    [
+      "Выбери пропущенное слово или выражение.\nWhile we ___, a deer ran across the road.",
+      [
+        "were drive",
+        "were driving",
+        "are driving"
+      ],
+      1,
+      "Past Simple передаёт ход событий, Past Continuous описывает фон, Past Perfect показывает более раннее событие.\nWhile we were driving, a deer ran across the road."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nWhen we got to the cinema, the film ___.",
+      [
+        "has already started",
+        "had already started",
+        "had already start"
+      ],
+      1,
+      "Для события, которое произошло раньше другого события в прошлом: had + третья форма глагола.\nWhen we got to the cinema, the film had already started."
+    ],
+    [
+      "В этом примере правильно использовано правило «Used to»?\nI didn’t used to like olives.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Used to + начальная форма описывает прежние привычки и состояния. В вопросе и отрицании с did пишем use to.\nПравильный пример: I didn’t use to like olives."
+    ]
+  ],
+  "solutions-int/2": [
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ there last summer.",
+      [
+        "have gone",
+        "go",
+        "went"
+      ],
+      2,
+      "С yesterday, last week и другими завершёнными периодами используем Past Simple. Для опыта без указания такого момента подходит Present Perfect.\nI went there last summer."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ all morning and I still haven’t finished.",
+      [
+        "have been reading",
+        "am read",
+        "have reading"
+      ],
+      0,
+      "Have/has been + -ing. Подчёркиваем длительность продолжающегося или недавно закончившегося действия. Simple чаще подчёркивает результат.\nI have been reading all morning and I still haven’t finished."
+    ],
+    [
+      "В этом примере правильно использовано правило «Составные слова»?\nIt’s a ten-minutes walk.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Два слова могут называть один предмет: film star, school bus. У многих составных прилагательных перед существительным ставится дефис.\nПравильный пример: It’s a ten-minute walk."
+    ]
+  ],
+  "solutions-int/3": [
+    [
+      "Выбери пропущенное слово или выражение.\nHis lights are on and I can hear him talking inside. He ___ at home.",
+      [
+        "must to be",
+        "must be",
+        "must being"
+      ],
+      1,
+      "Must — уверенный вывод, might/may/could — возможность, can’t — уверенность, что это невозможно.\nHis lights are on and I can hear him talking inside. He must be at home."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nIf it rains, we ___ home.",
+      [
+        "will staying",
+        "will stay",
+        "will stays"
+      ],
+      1,
+      "Реальное условие на будущее: if + Present Simple, затем will + начальная форма.\nIf it rains, we will stay home."
+    ],
+    [
+      "В этом примере правильно использовано правило «Future Continuous и Future Perfect»?\nBy Friday we will have finished the report.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Will be + -ing — действие в процессе в будущем. Will have + третья форма — действие, завершённое к заданному моменту.\nПравильный пример: By Friday we will have finished the report."
+    ]
+  ],
+  "solutions-int/4": [
+    [
+      "Выбери пропущенное слово или выражение.\nThis road is ___ than the old one.",
+      [
+        "widest",
+        "more wider",
+        "wider"
+      ],
+      2,
+      "У коротких прилагательных обычно -er, у длинных — more. Второй предмет вводим через than. Good → better.\nThis road is wider than the old one."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nIt’s the ___ mountain in the country.",
+      [
+        "highest",
+        "more high",
+        "higher"
+      ],
+      0,
+      "The + -est у коротких прилагательных, the most — у длинных. Good → best, bad → worst.\nIt’s the highest mountain in the country."
+    ],
+    [
+      "В этом примере правильно использовано правило «Двойные сравнительные конструкции»?\nThe more you practise, the better you get.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Colder and colder — всё холоднее. The more …, the better … связывает изменения двух величин.\nПравильный пример: The more you practise, the better you get."
+    ]
+  ],
+  "solutions-int/5": [
+    [
+      "Выбери пропущенное слово или выражение.\nHow ___ apples did you buy?",
+      [
+        "little",
+        "many",
+        "much"
+      ],
+      1,
+      "Many/a few — с исчисляемыми во множественном числе, much/a little — с неисчисляемыми. A lot of подходит для обеих групп.\nHow many apples did you buy?"
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nNeither ___ had a ticket.",
+      [
+        "of them",
+        "of they",
+        "them"
+      ],
+      0,
+      "Each и every обычно идут с единственным числом. Both — о двух, neither — ни об одном из двух. Перед them используем of.\nNeither of them had a ticket."
+    ],
+    [
+      "В этом примере правильно использовано правило «Модальные глаголы о прошлом»?\nShe didn’t answer. She might has left her phone at home.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Для предположения о прошлом: must/might/can’t + have + третья форма. Should have выражает критику или сожаление.\nПравильный пример: She didn’t answer. She might have left her phone at home."
+    ]
+  ],
+  "solutions-int/6": [
+    [
+      "Выбери пропущенное слово или выражение.\nA bakery is a place ___ you can buy bread.",
+      [
+        "when",
+        "where",
+        "who"
+      ],
+      1,
+      "Who — о людях, which — о вещах, where — о местах. That может заменять who или which в определительных придаточных.\nA bakery is a place where you can buy bread."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nThe book ___ won the prize is on the shelf.",
+      [
+        "who",
+        "where",
+        "which"
+      ],
+      2,
+      "В определительном придаточном можно опустить who/which/that, если оно дополнение. Если оно подлежащее, оно необходимо.\nThe book which won the prize is on the shelf."
+    ],
+    [
+      "В этом примере правильно использовано правило «Неопределительные придаточные»?\nMy aunt, who lives in Leeds, is visiting us.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Они добавляют необязательную информацию, отделяются запятыми и не используют that. Who — о людях, which — о вещах.\nПравильный пример: My aunt, who lives in Leeds, is visiting us."
+    ]
+  ],
+  "solutions-int/7": [
+    [
+      "Выбери пропущенное слово или выражение.\nThe bridge ___ in 1998.",
+      [
+        "was build",
+        "were built",
+        "was built"
+      ],
+      2,
+      "Be в нужном времени + третья форма. Present Simple: am/is/are. Past Simple: was/were.\nThe bridge was built in 1998."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nThe form must ___ today.",
+      [
+        "be signed",
+        "be sign",
+        "been signed"
+      ],
+      0,
+      "Пассив сохраняет форму времени: has been repaired, is being repaired, must be repaired. С модальным глаголом используем be + третья форма.\nThe form must be signed today."
+    ],
+    [
+      "В этом примере правильно использовано правило «Have something done»?\nI had my phone repair yesterday.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Have + предмет + третья форма означает, что действие для нас выполняет другой человек.\nПравильный пример: I had my phone repaired yesterday."
+    ]
+  ],
+  "solutions-int/8": [
+    [
+      "Выбери пропущенное слово или выражение.\n“I will call.” → She said she ___ call.",
+      [
+        "would",
+        "will to",
+        "had"
+      ],
+      0,
+      "После said/told в прошлом настоящее часто заменяем прошедшим. Will → would, can → could. Tell требует адресата без to.\n“I will call.” → She said she would call."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nHe asked me where ___.",
+      [
+        "did I live",
+        "I lived",
+        "was I live"
+      ],
+      1,
+      "После asked используем порядок слов утверждения. Общий вопрос вводится if/whether.\nHe asked me where I lived."
+    ],
+    [
+      "В этом примере правильно использовано правило «Глаголы сообщения»?\nShe admitted to take the key.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Advise и persuade требуют адресата и to + глагол. После admit и deny обычно ставим -ing.\nПравильный пример: She admitted taking the key."
+    ]
+  ],
+  "solutions-int/9": [
+    [
+      "Выбери пропущенное слово или выражение.\nIf we’d left earlier, we ___ the train.",
+      [
+        "would catch yesterday",
+        "would have caught",
+        "would have catch"
+      ],
+      1,
+      "О прошлом, которое уже не изменить: if + had + третья форма, затем would have + третья форма.\nIf we’d left earlier, we would have caught the train."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\n___ to the station, I saw an old friend.",
+      [
+        "Walking",
+        "Walks",
+        "Having walk"
+      ],
+      0,
+      "Present participle на -ing выражает сопутствующее действие. Past participle часто имеет страдательное значение. Подлежащее должно быть понятно из главной части.\nWalking to the station, I saw an old friend."
+    ],
+    [
+      "В этом примере правильно использовано правило «Глагол + инфинитив или -ing»?\nShe stopped to smoking and hasn’t smoked since.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "После decide используем to + начальная форма, после enjoy — -ing. Stop doing — прекратить действие, stop to do — остановиться ради другого действия.\nПравильный пример: She stopped smoking and hasn’t smoked since."
+    ]
+  ],
+  "english-file-pre/1": [
+    [
+      "Выбери пропущенное слово или выражение.\nWho ___ last night?",
+      [
+        "did called you",
+        "you called",
+        "called you"
+      ],
+      2,
+      "С вопросительным словом обычно идёт вспомогательный глагол, затем подлежащее. Если who/what — подлежащее, do/did не нужны.\nWho called you last night?"
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nSam ___ chess every Friday.",
+      [
+        "is play",
+        "play",
+        "plays"
+      ],
+      2,
+      "Для фактов и регулярных действий. С he/she/it в утверждении добавляем -s или -es. В вопросе после does — основная форма.\nSam plays chess every Friday."
+    ],
+    [
+      "В этом примере правильно использовано правило «Present Continuous»?\nLook! They playing outside.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Для действия сейчас: am/is/are + глагол на -ing. Отрицание — not после be.\nПравильный пример: Look! They are playing outside."
+    ]
+  ],
+  "english-file-pre/2": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe ___ a museum yesterday.",
+      [
+        "visit",
+        "did visited",
+        "visited"
+      ],
+      2,
+      "Для законченных событий в прошлом. Правильные глаголы получают -ed, у неправильных берём вторую форму. После didn’t возвращаем начальную форму.\nWe visited a museum yesterday."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ when the phone rang.",
+      [
+        "am cooking",
+        "was cook",
+        "was cooking"
+      ],
+      2,
+      "Действие в процессе в прошлом: was/were + -ing. Past Simple может обозначать событие, которое его прервало.\nI was cooking when the phone rang."
+    ],
+    [
+      "В этом примере правильно использовано правило «Предлоги времени»?\nOur lesson starts at six o’clock.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "At — точное время, on — дни и даты, in — месяцы, годы и части дня.\nПравильный пример: Our lesson starts at six o’clock."
+    ]
+  ],
+  "english-file-pre/3": [
+    [
+      "Выбери пропущенное слово или выражение.\nLook at those clouds! It ___.",
+      [
+        "going to rain",
+        "going rain",
+        "is going to rain"
+      ],
+      2,
+      "Am/is/are going to + начальная форма выражает намерение или прогноз по видимым признакам.\nLook at those clouds! It is going to rain."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ Rosa tomorrow. We’ve arranged the time and place.",
+      [
+        "meet am",
+        "met",
+        "am meeting"
+      ],
+      2,
+      "Для уже согласованной встречи или поездки используется am/is/are + -ing с указанием будущего времени.\nI am meeting Rosa tomorrow. We’ve arranged the time and place."
+    ],
+    [
+      "В этом примере правильно использовано правило «Определительные придаточные»?\nA bakery is a place who you can buy bread.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Who — о людях, which — о вещах, where — о местах. That может заменять who или which в определительных придаточных.\nПравильный пример: A bakery is a place where you can buy bread."
+    ]
+  ],
+  "english-file-pre/4": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe haven’t booked the tickets ___.",
+      [
+        "just",
+        "ever",
+        "yet"
+      ],
+      2,
+      "Just и already обычно идут между have/has и третьей формой. Yet идёт в конце вопроса или отрицания.\nWe haven’t booked the tickets yet."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI ___ there last summer.",
+      [
+        "have gone",
+        "went",
+        "go"
+      ],
+      1,
+      "С yesterday, last week и другими завершёнными периодами используем Past Simple. Для опыта без указания такого момента подходит Present Perfect.\nI went there last summer."
+    ],
+    [
+      "В этом примере правильно использовано правило «Неопределённые местоимения»?\nI didn’t see no one someone there.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Someone/something — кто-то/что-то. Anyone/anything часто употребляются в вопросах и отрицаниях. Nobody/nothing уже несут отрицание.\nПравильный пример: I didn’t see anyone there."
+    ]
+  ],
+  "english-file-pre/5": [
+    [
+      "Выбери пропущенное слово или выражение.\nThis road is ___ than the old one.",
+      [
+        "wider",
+        "more wider",
+        "widest"
+      ],
+      0,
+      "У коротких прилагательных обычно -er, у длинных — more. Второй предмет вводим через than. Good → better.\nThis road is wider than the old one."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nThis bag isn’t as heavy ___ mine.",
+      [
+        "as",
+        "than",
+        "like"
+      ],
+      0,
+      "As + прилагательное + as выражает равенство. Not as … as показывает, что степень признака меньше.\nThis bag isn’t as heavy as mine."
+    ],
+    [
+      "В этом примере правильно использовано правило «Превосходная степень»?\nIt’s the higher mountain in the country.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "The + -est у коротких прилагательных, the most — у длинных. Good → best, bad → worst.\nПравильный пример: It’s the highest mountain in the country."
+    ]
+  ],
+  "english-file-pre/6": [
+    [
+      "Выбери пропущенное слово или выражение.\nI think our team ___.",
+      [
+        "will win",
+        "will wins",
+        "will to win"
+      ],
+      0,
+      "Will + начальная форма подходит для прогнозов и решений в момент разговора. Won’t — отрицание.\nI think our team will win."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\n___ open the window?",
+      [
+        "Shall I",
+        "Do I shall",
+        "Have I"
+      ],
+      0,
+      "Will выражает обещание или решение в момент речи. Shall I …? и Shall we …? используются для предложения.\nShall I open the window?"
+    ],
+    [
+      "В этом примере правильно использовано правило «Усилители и смягчители»?\nThe film was a lot of boring.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Very и really усиливают признак. Quite, rather и a bit меняют степень признака. A bit часто употребляют с негативной оценкой.\nПравильный пример: The film was a bit boring."
+    ]
+  ],
+  "english-file-pre/7": [
+    [
+      "Выбери пропущенное слово или выражение.\nThey decided ___ for the bus.",
+      [
+        "waited",
+        "to wait",
+        "waiting"
+      ],
+      1,
+      "После want, hope и decide ставим to + начальная форма. To-инфинитив может указывать цель.\nThey decided to wait for the bus."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI enjoy ___ on the train.",
+      [
+        "read",
+        "reading",
+        "to read"
+      ],
+      1,
+      "После enjoy, avoid и finish используем -ing. Эта форма также может быть подлежащим или идти после предлога.\nI enjoy reading on the train."
+    ],
+    [
+      "В этом примере правильно использовано правило «Have to и don’t have to»?\nYou mustn’t bring a pen. We’ll give you one.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Have to означает необходимость. Don’t have to означает отсутствие необходимости. В прошлом употребляем had to.\nПравильный пример: You don’t have to bring a pen. We’ll give you one."
+    ]
+  ],
+  "english-file-pre/8": [
+    [
+      "Выбери пропущенное слово или выражение.\nYou should ___ if you feel ill.",
+      [
+        "rest",
+        "to rest",
+        "resting"
+      ],
+      0,
+      "Для совета используем should + начальная форма или ought to + начальная форма.\nYou should rest if you feel ill."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nIf it rains, we ___ home.",
+      [
+        "will stays",
+        "will staying",
+        "will stay"
+      ],
+      2,
+      "Реальное условие на будущее: if + Present Simple, затем will + начальная форма.\nIf it rains, we will stay home."
+    ],
+    [
+      "В этом примере правильно использовано правило «Притяжательные местоимения»?\nThis scarf belongs to me. It’s my.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      1,
+      "Mine, yours, his, hers, ours и theirs заменяют сочетание притяжательного слова с существительным.\nПравильный пример: This scarf belongs to me. It’s mine."
+    ]
+  ],
+  "english-file-pre/9": [
+    [
+      "Выбери пропущенное слово или выражение.\nIf I had more time, I ___ Italian.",
+      [
+        "would learn",
+        "would to learn",
+        "will learn yesterday"
+      ],
+      0,
+      "Воображаемая ситуация: if + Past Simple, затем would + начальная форма.\nIf I had more time, I would learn Italian."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nI’ve lived here ___ 2020.",
+      [
+        "during",
+        "since",
+        "for"
+      ],
+      1,
+      "Для действия, начавшегося в прошлом и продолжающегося сейчас, используем Present Perfect. For показывает длительность, since — момент начала.\nI’ve lived here since 2020."
+    ],
+    [
+      "В этом примере правильно использовано правило «Present Perfect и Past Simple»?\nI went there last summer.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "С yesterday, last week и другими завершёнными периодами используем Past Simple. Для опыта без указания такого момента подходит Present Perfect.\nПравильный пример: I went there last summer."
+    ]
+  ],
+  "english-file-pre/10": [
+    [
+      "Выбери пропущенное слово или выражение.\nWe walked ___ the bridge to the other side.",
+      [
+        "at",
+        "across",
+        "onto from"
+      ],
+      1,
+      "Across показывает движение с одной стороны на другую, through — через внутреннее пространство, towards — по направлению к.\nWe walked across the bridge to the other side."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nPlease turn ___.",
+      [
+        "off it",
+        "it to off",
+        "it off"
+      ],
+      2,
+      "У разделяемого глагола местоимение ставим между глаголом и частицей. Неразделяемые выражения вроде look after сохраняют порядок.\nPlease turn it off."
+    ],
+    [
+      "В этом примере правильно использовано правило «Пассивный залог»?\nThe bridge was built in 1998.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "Be в нужном времени + третья форма. Present Simple: am/is/are. Past Simple: was/were.\nПравильный пример: The bridge was built in 1998."
+    ]
+  ],
+  "english-file-pre/11": [
+    [
+      "Выбери пропущенное слово или выражение.\nI didn’t ___ like olives.",
+      [
+        "used to",
+        "using to",
+        "use to"
+      ],
+      2,
+      "Used to + начальная форма описывает прежние привычки и состояния. В вопросе и отрицании с did пишем use to.\nI didn’t use to like olives."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\nIt might ___ tonight.",
+      [
+        "snow",
+        "snowing",
+        "to snow"
+      ],
+      0,
+      "May, might и could показывают возможность. После них ставим начальную форму без to.\nIt might snow tonight."
+    ],
+    [
+      "В этом примере правильно использовано правило «Согласие с so и neither»?\n“I don’t like it.” “Neither do I.”",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "С утвердительной репликой используем so + вспомогательный глагол + подлежащее. С отрицательной — neither + вспомогательный глагол + подлежащее.\nПравильный пример: “I don’t like it.” “Neither do I.”"
+    ]
+  ],
+  "english-file-pre/12": [
+    [
+      "Выбери пропущенное слово или выражение.\nWhen we got to the cinema, the film ___.",
+      [
+        "has already started",
+        "had already started",
+        "had already start"
+      ],
+      1,
+      "Для события, которое произошло раньше другого события в прошлом: had + третья форма глагола.\nWhen we got to the cinema, the film had already started."
+    ],
+    [
+      "Выбери пропущенное слово или выражение.\n“I will call.” → She said she ___ call.",
+      [
+        "would",
+        "will to",
+        "had"
+      ],
+      0,
+      "После said/told в прошлом настоящее часто заменяем прошедшим. Will → would, can → could. Tell требует адресата без to.\n“I will call.” → She said she would call."
+    ],
+    [
+      "В этом примере правильно использовано правило «Say и tell»?\nShe told us the news.",
+      [
+        "Правда",
+        "Ложь"
+      ],
+      0,
+      "После tell сразу ставим адресата. После say сообщение можно добавить напрямую, а адресат присоединяется через to.\nПравильный пример: She told us the news."
+    ]
   ]
 }
