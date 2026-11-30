@@ -12,6 +12,11 @@ class PhraseGame:
         self.screen = screen
         self.storage = storage
 
+    def progress(self, chat, book, units):
+        assembled = self.storage.phrases_assembled(chat, book)
+        totals = {unit["id"]: len(PHRASES.get(f"{book}/{unit['id']}", ())) for unit in units}
+        return sum(min(assembled.get(uid, 0), total) for uid, total in totals.items()), sum(totals.values())
+
     def button(self, chat, book, unit):
         if not PHRASES.get(f"{book}/{unit}"):
             return None

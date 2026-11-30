@@ -35,6 +35,9 @@ class Student:
                           f"✅ Карточки: {known} из {total}"])
             if tests:
                 lines.append(f"🎮 Тесты: {finished} из {len(tests)}")
+            assembled, phrase_total = self.phrase_game.progress(chat, book_id, units)
+            if phrase_total:
+                lines.append(f"🧩 Фразы: {assembled} из {phrase_total}")
             lines.extend(["", "Выбери урок."])
         else:
             lines.append("Учитель пока не открыл уроки.")

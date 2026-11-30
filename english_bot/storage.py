@@ -37,6 +37,13 @@ class Storage:
                 hinted INTEGER NOT NULL, score INTEGER NOT NULL, revision INTEGER NOT NULL,
                 PRIMARY KEY (student, book, unit)
             );
+            CREATE TABLE IF NOT EXISTS phrase_progress (
+                student INTEGER NOT NULL, book TEXT NOT NULL, unit TEXT NOT NULL,
+                assembled INTEGER NOT NULL,
+                PRIMARY KEY (student, book, unit)
+            );
+            INSERT OR IGNORE INTO phrase_progress(student, book, unit, assembled)
+            SELECT student, book, unit, step FROM phrase_rounds WHERE step > 0;
             CREATE TABLE IF NOT EXISTS results (
                 student INTEGER, book TEXT, unit TEXT, best INTEGER NOT NULL,
                 attempts INTEGER NOT NULL,
@@ -179,7 +186,18 @@ class Storage:
                 UPDATE phrase_rounds SET step=?, placed=?, hinted=?, score=?, revision=revision+1
                 WHERE student=? AND book=? AND unit=? AND token=? AND revision=?
             """, (step, placed, hinted, score, *key, round_["token"], round_["revision"]))
+            if saved.rowcount and step > round_["step"]:
+                self.db.execute("""
+                    INSERT INTO phrase_progress VALUES (?, ?, ?, ?)
+                    ON CONFLICT(student, book, unit) DO UPDATE
+                    SET assembled=max(assembled, excluded.assembled)
+                """, (*key, step))
         return self.phrase_round(*key) if saved.rowcount else None
+
+    def phrases_assembled(self, student, book):
+        return {row["unit"]: row["assembled"] for row in self.all("""
+            SELECT unit, assembled FROM phrase_progress WHERE student=? AND book=?
+        """, student, book)}
 
     def result(self, student, book, unit):
         return self.one("SELECT * FROM results WHERE student=? AND book=? AND unit=?", student, book, unit)
