@@ -1,10 +1,13 @@
 from .content import BOOKS, cards, get_unit, index, questions, unit_label
 
+from .phrase_game import PhraseGame
+
 
 class Student:
     def __init__(self, screen, storage):
         self.screen = screen
         self.storage = storage
+        self.phrase_game = PhraseGame(screen, storage)
 
     def home(self, chat, *, after=None):
         student = self.storage.student(chat)
@@ -46,6 +49,7 @@ class Student:
             "2. Открой урок и нажми «📚 Повторить». «Знаю» сохраняет отметку, "
             "а «Дальше» оставляет карточку на потом.\n"
             "3. Нажми «🎮 Пройти тест» и выбирай ответы. После каждого ответа будет объяснение.\n\n"
+            "4. В игре «🧩 Собери фразу» нажимай на английские слова по порядку.\n\n"
             "Чтобы вернуться в начало и посмотреть прогресс, выбери /start в меню Telegram.",
             [[("↩ К урокам", "s")]], after=after,
         )
@@ -66,8 +70,11 @@ class Student:
             result = self.storage.result(chat, book, uid)
             if result:
                 lines.append(f"Лучший тест: {result['best']} из {test_size}")
+        game_button = self.phrase_game.button(chat, book, uid)
+        if game_button:
+            rows.append([game_button])
         rows.append([("↩ К урокам", "s")])
-        lines.extend(["", "Повтори слова и правила или проверь себя в тесте."])
+        lines.extend(["", "Повтори карточки, пройди тест или собери фразу."])
         self.screen.show(chat, "\n".join(lines), rows)
 
     def review(self, chat, book, unit, args):
@@ -183,6 +190,8 @@ class Student:
             self.unit_menu(chat, book, unit)
         elif action in {"q", "r", "n"}:
             self.quiz_action(chat, book, unit, action, args)
+        elif action == "p":
+            self.phrase_game.play(chat, book, uid, args)
         elif action == "v":
             self.review(chat, book, unit, args)
         elif len(args) >= 2 and args[0] in {"w", "g"}:

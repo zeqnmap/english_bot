@@ -31,6 +31,12 @@ class Storage:
                 step INTEGER NOT NULL, score INTEGER NOT NULL,
                 PRIMARY KEY (student, book, unit)
             );
+            CREATE TABLE IF NOT EXISTS phrase_rounds (
+                student INTEGER NOT NULL, book TEXT NOT NULL, unit TEXT NOT NULL,
+                token TEXT NOT NULL, step INTEGER NOT NULL, placed INTEGER NOT NULL,
+                hinted INTEGER NOT NULL, score INTEGER NOT NULL, revision INTEGER NOT NULL,
+                PRIMARY KEY (student, book, unit)
+            );
             CREATE TABLE IF NOT EXISTS results (
                 student INTEGER, book TEXT, unit TEXT, best INTEGER NOT NULL,
                 attempts INTEGER NOT NULL,
@@ -148,6 +154,32 @@ class Storage:
                         SET best=max(best, excluded.best), attempts=attempts+1
                     """, (student, book, unit, score))
         return (step, score) if saved.rowcount else None
+
+    def phrase_round(self, student, book, unit):
+        return self.one("SELECT * FROM phrase_rounds WHERE student=? AND book=? AND unit=?",
+                        student, book, unit)
+
+    def start_phrase_round(self, student, book, unit):
+        with self.db:
+            self.db.execute("""
+                INSERT OR REPLACE INTO phrase_rounds VALUES (?, ?, ?, ?, 0, 0, 0, 0, 0)
+            """, (student, book, unit, token_hex(5)))
+        return self.phrase_round(student, book, unit)
+
+    def advance_phrase(self, round_, length, hint):
+        step, placed = round_["step"], round_["placed"] + 1
+        hinted, score = bool(round_["hinted"] or hint), round_["score"]
+        if placed == length:
+            step, placed = step + 1, 0
+            score += int(not hinted)
+            hinted = False
+        key = tuple(round_[field] for field in ("student", "book", "unit"))
+        with self.db:
+            saved = self.db.execute("""
+                UPDATE phrase_rounds SET step=?, placed=?, hinted=?, score=?, revision=revision+1
+                WHERE student=? AND book=? AND unit=? AND token=? AND revision=?
+            """, (step, placed, hinted, score, *key, round_["token"], round_["revision"]))
+        return self.phrase_round(*key) if saved.rowcount else None
 
     def result(self, student, book, unit):
         return self.one("SELECT * FROM results WHERE student=? AND book=? AND unit=?", student, book, unit)
